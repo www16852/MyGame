@@ -81,7 +81,7 @@
    ============================================================ */
 
 window.GAMES_DATA = {
-  lastUpdated: "2026-12-05",
+  lastUpdated: "2026-12-06",
 
   games: [
     {
@@ -99,7 +99,7 @@ window.GAMES_DATA = {
         official: ""
       },
       playerCount: "單人 / 線上合作 / PvP / 大型多人線上 (MMO)",
-      price: { current: "", original: "", discount: "", note: "尚未定價（Coming Soon）", asOf: "2026-12-05" },
+      price: { current: "", original: "", discount: "", note: "尚未定價（Coming Soon）", asOf: "2026-12-06" },
       events: [
         { type: "beta", date: "2026年5月30日 ~ 6月2日", sort: "2026-05-30", note: "首次限時限量技術測試（小規模）已結束，開放首個區域「翠影谷地」，含 19 種可收集生物與 4 名頭目，約 3~5 小時內容；本次僅支援單人模式，多人功能仍在開發中" },
         { type: "announcement", date: "2026年7月6日", sort: "2026-07-06", note: "開啟社群「生物命名活動」，邀請玩家為兩種即將亮相的新生物投票命名（徵集期 7/6~7/19，社群投票期 7/23~7/29）；入選玩家名字將永久記錄於遊戲圖鑑" },
@@ -134,7 +134,7 @@ window.GAMES_DATA = {
         official: ""
       },
       playerCount: "單人（含全球排行榜無盡模式）",
-      price: { current: "", original: "", discount: "", note: "尚未定價；試玩版免費開放中（Coming Soon）", asOf: "2026-12-05" },
+      price: { current: "", original: "", discount: "", note: "尚未定價；試玩版免費開放中（Coming Soon）", asOf: "2026-12-06" },
       events: [
         { type: "demo", date: "2026年7月16日起開放", sort: "2026-07-16", note: "Steam 免費試玩版上架；初上架特別好評 92%，截至 9 月 1 日評論數約 1,965 則、好評率 89%（特別好評）；峰值同時上線約 12,000 人，10 天內吸引逾 30 萬試玩玩家（GameDiscover.co 統計），兩週累積逾 20 萬玩家完成約 200 萬次通關；含 8 種難度、每週更新與社群活動；此前經歷 3,000+ 人封閉 Alpha 測試" },
         { type: "announcement", date: "2026年7月23日", sort: "2026-07-23", note: "試玩版首次平衡更新 Patch 0.5.1.718：針對社群回饋大幅擴充可行策略並加入 QoL 優化；截至上線一週試玩人數突破 20 萬；傳奇探索遺物（Legendary Quest Relics）商店費用由 30 降至 25" },
@@ -161,6 +161,12 @@ window.GAMES_DATA = {
   ],
 
   news: [
+    {
+      date: "2026-12-06",
+      gameId: "subnautica2",
+      title: "《深海迷航 2》Tar Trek 存檔 Bug + Hotfix 0.2.0.1（12/3 預定）；Krafton vs. Unknown Worlds 法律糾紛和解（CEO Ted Gill 離職）；《Windblown》-30%（NT$ 307）至 12/17；《不朽之樹》Demo 至 12/8；《Chained Beasts》v1.1 仍計畫 12 月推出",
+      body: "《深海迷航 2》（Subnautica 2）EA 2.0「Tar Trek」更新（12/1 上線）後爆出存檔 Bug：v0.1.2.3 或更早版本的存檔在讀取時可能卡在載入畫面（Dash 冷卻狀態殘留）；Unknown Worlds 於 12/1 確認問題並發布臨時解決方案（建議受影響玩家備份存檔），Hotfix 0.2.0.1 預定 12/3 推出修復。另，Krafton 與 Unknown Worlds 共同創辦人 Charlie Cleveland、Max McGuire、Ted Gill 的法律糾紛已正式和解：Krafton 撤銷所有未決法律程序，CEO Ted Gill 作為和解條件退出 Unknown Worlds，遊戲開發持續推進。《Windblown》（Motion Twin《Dead Cells》原班人馬）Steam 目前展開 -30% 折扣（NT$ 307，原價 NT$ 439），截止日 12 月 17 日；遊戲仍在 Early Access（最後一次 EA 大型更新「0.9999999」已於 10/24 推出），Steam 頁面顯示「1.0 is the next step!」但確切日期仍待公布；整體好評率維持特別好評 92%（5,000+ 則）。《不朽之樹》（Never Wither）Demo 目前仍免費開放中（至台灣時間 12 月 8 日上午 11:00），支援多人連線合作；正式上市日期仍為 TBA。《Chained Beasts》v1.1（新競技場、新 Boss、新武器、新敵人）仍計畫 2026 年 12 月推出（Featherweight Games 官方路線圖確認），尚無確切日期；Black Friday -35% 折扣（NT$ 245，原價 NT$ 377）仍在進行中，截止日待確認。《Stormforge》11/20 推出 DLSS 修復更新（含 33 項改善），Steam 評論成長至 311 則（特別好評 87%）。《Guildrun》Demo 維持純維護模式（完整版目標 2027 年），無新公告。各遊戲 Steam 台灣區定價無其他新折扣（除 Chained Beasts -35%、Tears of Metal -20%、The Spell Brigade -55%、Windblown -30% 仍進行中外）。"
+    },
     {
       date: "2026-12-05",
       gameId: "",
@@ -1202,7 +1208,7 @@ window.GAMES_DATA = {
       added: "2026-11-05",
       rating: "特別好評 90%（343+ 則）",
       reason: "人型犬傭兵小隊空降敵意外星行星：在資源有限的環境中即時建造防禦工事、採集物資，並以 Roguelike 升級系統強化能力抵禦外星蟲群浪潮；最多 4 人線上合作，合作分工操控防禦設施與火力輸出。EA 開局內容包含 5 名可玩 Gravhound 角色、7 個太陽系、25 顆行星、21 種防禦系統與 60 個可解鎖 Mod，以及 1~6 人特殊 Boss 戰「Juggernaut」。2026 年 11 月 2 日搶先體驗上線，首日即加入 Xbox Game Pass（PC/主機）；EA 上線兩週評論成長至 343+ 則、特別好評 90%，開發商預計 EA 約 6 個月後推出 1.0 正式版（正式版前預計漲價）；Steam 台灣區 -25% 首發折扣已於 11 月 16 日截止，現售原價 NT$ 349。",
-      price: { current: "NT$ 349", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 261", lowCut: "-25%", lowDate: "2026-11-02" },
+      price: { current: "NT$ 349", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 261", lowCut: "-25%", lowDate: "2026-11-02" },
       links: { steam: "https://store.steampowered.com/app/2440760/GRAVHOUNDS/", official: "" }
     },
     {
@@ -1214,7 +1220,7 @@ window.GAMES_DATA = {
       developer: "Featherweight Games",
       platforms: ["PC", "PS5", "Xbox Series", "Switch"],
       playerCount: "1~4 人線上合作（支援跨平台、分割螢幕與遠端遊玩）",
-      price: { current: "NT$ 245", original: "NT$ 377", discount: "-35%", note: "", asOf: "2026-12-05", low: "NT$ 245", lowCut: "-35%", lowDate: "2026-10-15" },
+      price: { current: "NT$ 245", original: "NT$ 377", discount: "-35%", note: "", asOf: "2026-12-06", low: "NT$ 245", lowCut: "-35%", lowDate: "2026-10-15" },
       released: "2026年10月15日（1.0 正式版）",
       sort: "2026-10-15",
       added: "2026-10-16",
@@ -1231,7 +1237,7 @@ window.GAMES_DATA = {
       developer: "TEAM HORAY",
       platforms: ["PC", "Mac"],
       playerCount: "單人 / 1~4 人線上合作",
-      price: { current: "NT$ 343", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 160", lowCut: "-40%", lowDate: "2026-07-31" },
+      price: { current: "NT$ 343", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 160", lowCut: "-40%", lowDate: "2026-07-31" },
       released: "2026年7月31日（1.0 正式版）",
       sort: "2026-07-31",
       added: "2026-08-21",
@@ -1248,12 +1254,12 @@ window.GAMES_DATA = {
       developer: "Unknown Worlds",
       platforms: ["PC", "Xbox Series"],
       playerCount: "單人 / 最多 4 人合作",
-      price: { current: "NT$ 699", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 699", lowCut: "", lowDate: "2026-05-11" },
+      price: { current: "NT$ 699", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 699", lowCut: "", lowDate: "2026-05-11" },
       released: "2026年5月14日 搶先體驗",
       sort: "2026-05-14",
       added: "2026-07-15",
       rating: "特別好評 93%（英語 70,356 則，全語言 124,953 則）；近 30 天 90%",
-      reason: "系列首度支援 4 人合作的外星海洋生存續作，新增 DNA 改造系統與全新生態海域。EA 上市不到兩個月突破 500 萬份銷量。7月8日「1.1 Adaptive Measures」新增 Coral Gardens 與 Axum Ruins 兩座 Biolab、Biomod 槽位從 4 擴充至 6；8 月 19 日「1.2 Buddy System」合作大更新：近距語音聊天（Proximity Chat，遠距切換為無線電）、玩家物品交易、死亡復活機制、角色表情、追蹤標籤、2 位新角色及更多潛水衣配色；9/1 Hotfix 1 修復 Axum Turbine 問題、Proximity Chat 改為 PTT。**2026/10/15 官方正式公布 Update 2.0（EA 2.0）詳細內容**，稱為「迄今最實質性的更新」：全新「收藏者利維坦（Collector Leviathan）」棲息地作為新探索大區（由五個全新生態區構成）、全新故事章節、Collector Leviathan 全新行為機制，以及全新載具「青蛙底盤（Seafrog Chassis）」大幅擴充 Tadpole 的能力；**2026/11/07 Kotaku 訪談**更多細節：創意總監稱此區域為「迄今最恐怖的區域之一」、Tadpole 底盤加裝手臂與腿、圓形房間（Round Room）基地模組回歸。**2026/12/01 EA 2.0「Tar Trek」正式上線**（PC/Xbox Series X|S，PST 08:00）：全新「Tar Delta」區域（大下顎農場、家園廢墟、焦油平原、焦油深溝、收藏區共五大生態區），系列史上最恐怖的區域之一；Tadpole 升級「FROG 底盤（Seafrog Chassis）」可行走、跳躍、攀爬並搬運重物；新建造組件（圓形房間 Round Room、資源破碎機、放射熱能發電機、玻璃端蓋）；Collector Leviathan 更新行為機制；新增官方波蘭語與土耳其語翻譯；EA 預計持續 2~3 年。整體評論維持特別好評 93%（70,000+ 則），可加入 Xbox Game Pass 遊玩。",
+      reason: "系列首度支援 4 人合作的外星海洋生存續作，新增 DNA 改造系統與全新生態海域。EA 上市不到兩個月突破 500 萬份銷量。7月8日「1.1 Adaptive Measures」新增 Coral Gardens 與 Axum Ruins 兩座 Biolab、Biomod 槽位從 4 擴充至 6；8 月 19 日「1.2 Buddy System」合作大更新：近距語音聊天（Proximity Chat，遠距切換為無線電）、玩家物品交易、死亡復活機制、角色表情、追蹤標籤、2 位新角色及更多潛水衣配色；9/1 Hotfix 1 修復 Axum Turbine 問題、Proximity Chat 改為 PTT。**2026/10/15 官方正式公布 Update 2.0（EA 2.0）詳細內容**，稱為「迄今最實質性的更新」：全新「收藏者利維坦（Collector Leviathan）」棲息地作為新探索大區（由五個全新生態區構成）、全新故事章節、Collector Leviathan 全新行為機制，以及全新載具「青蛙底盤（Seafrog Chassis）」大幅擴充 Tadpole 的能力；**2026/11/07 Kotaku 訪談**更多細節：創意總監稱此區域為「迄今最恐怖的區域之一」、Tadpole 底盤加裝手臂與腿、圓形房間（Round Room）基地模組回歸。**2026/12/01 EA 2.0「Tar Trek」正式上線**（PC/Xbox Series X|S，PST 08:00）：全新「Tar Delta」區域（大下顎農場、家園廢墟、焦油平原、焦油深溝、收藏區共五大生態區），系列史上最恐怖的區域之一；Tadpole 升級「FROG 底盤（Seafrog Chassis）」可行走、跳躍、攀爬並搬運重物；新建造組件（圓形房間 Round Room、資源破碎機、放射熱能發電機、玻璃端蓋）；Collector Leviathan 更新行為機制；新增官方波蘭語與土耳其語翻譯；EA 預計持續 2~3 年。整體評論維持特別好評 93%（70,000+ 則），可加入 Xbox Game Pass 遊玩。**2026/12/01 EA 2.0 Tar Trek 存檔 Bug**：本次更新導致部分 v0.1.2.3 或更早版本存檔的玩家讀取時遇到載入畫面卡死（Dash 冷卻狀態殘留引起）；Unknown Worlds 於 12/1 發布臨時解決方案（建議受影響玩家備份存檔），並原定 12/3 推出 Hotfix 0.2.0.1 修復。**Krafton vs. Unknown Worlds 法律糾紛已和解**：Krafton 與共同創辦人 Charlie Cleveland、Max McGuire、Ted Gill 的訴訟爭議正式和解（確切時間未確認），Krafton 撤銷所有未決法律程序；CEO Ted Gill 作為和解條件退出 Unknown Worlds；遊戲開發仍由 Unknown Worlds 持續推進中。",
       links: { steam: "https://store.steampowered.com/app/1962700/Subnautica_2/", official: "" }
     },
     {
@@ -1265,7 +1271,7 @@ window.GAMES_DATA = {
       developer: "",
       platforms: ["PC"],
       playerCount: "單人 / 1~3 人線上合作",
-      price: { current: "NT$ 216", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 194", lowCut: "-10%", lowDate: "2026-07-22" },
+      price: { current: "NT$ 216", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 194", lowCut: "-10%", lowDate: "2026-07-22" },
       released: "2026年7月22日",
       sort: "2026-07-22",
       added: "2026-09-07",
@@ -1282,7 +1288,7 @@ window.GAMES_DATA = {
       developer: "Iron Gate（發行：Coffee Stain Publishing）",
       platforms: ["PC", "Xbox Series", "Xbox One", "PS5", "Switch 2"],
       playerCount: "單人 / 最多 10 人合作",
-      price: { current: "NT$ 648", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 159", lowCut: "-50%", lowDate: "2024-12-13" },
+      price: { current: "NT$ 648", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 159", lowCut: "-50%", lowDate: "2024-12-13" },
       released: "2026年9月9日（1.0 正式版）",
       sort: "2026-09-09",
       added: "2026-09-14",
@@ -1299,7 +1305,7 @@ window.GAMES_DATA = {
       developer: "Keen Games",
       platforms: ["PC", "PS5"],
       playerCount: "單人 / 最多 16 人合作",
-      price: { current: "NT$ 779", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 374", lowCut: "-25%", lowDate: "2026-08-31" },
+      price: { current: "NT$ 779", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 374", lowCut: "-25%", lowDate: "2026-08-31" },
       released: "2024年1月24日 搶先體驗；2026年10月15日 1.0 正式版",
       sort: "2026-10-15",
       added: "2026-09-28",
@@ -1316,7 +1322,7 @@ window.GAMES_DATA = {
       developer: "Paper Cult",
       platforms: ["PC"],
       playerCount: "單人 / 1~4 人線上合作",
-      price: { current: "NT$ 375", original: "NT$ 469", discount: "-20%", note: "", asOf: "2026-12-05", low: "NT$ 375", lowCut: "-20%", lowDate: "2026-10-01" },
+      price: { current: "NT$ 375", original: "NT$ 469", discount: "-20%", note: "", asOf: "2026-12-06", low: "NT$ 375", lowCut: "-20%", lowDate: "2026-10-01" },
       released: "2026年7月22日 搶先體驗",
       sort: "2026-07-22",
       added: "2026-10-24",
@@ -1338,7 +1344,7 @@ window.GAMES_DATA = {
       added: "2026-11-17",
       rating: "特別好評 87%（49,000+ 則）",
       reason: "2026 年 Steam 生存類最熱門爆發新作之一：操控帆船在廣闊群島間航行探索、與最多 4 名好友合作採集資源、建造船艦與殖民地、對抗海盜並挑戰巨大海洋 Boss。自 2026 年 4 月 14 日搶先體驗上線後 48 小時內突破 50 萬份銷量、巔峰同時在線 113,930 人，累計超過 150 萬份銷量；Steam 評論達 49,000+ 則，特別好評 87%。首個重大更新「Ashlands（火山生態區）」亮相 Triple-i Initiative（10/8），帶來全新火山第四生態區、新 Boss、新船隻外觀系統大幅重做，發布時程確認為 2026～2027 冬季；遊戲不含 PvP，主打純粹合作體驗；史低 NT$ 439（-10%，2026-04-14）。",
-      price: { current: "NT$ 488", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 439", lowCut: "-10%", lowDate: "2026-04-14" },
+      price: { current: "NT$ 488", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 439", lowCut: "-10%", lowDate: "2026-04-14" },
       links: { steam: "https://store.steampowered.com/app/3041230/Windrose/", official: "" }
     },
     {
@@ -1354,8 +1360,8 @@ window.GAMES_DATA = {
       sort: "2026-11-10",
       added: "2026-11-24",
       rating: "特別好評 87%（311 則）",
-      reason: "D&D 與布蘭登．山德森《風暴光》宇宙世界觀啟發的開放世界合作生存建造遊戲。最多 8 人組隊在程序生成的魔法大陸上採集資源、建造要塞，並在週期性爆發的「魔法風暴（Stormwave）」中扺禦怪物浪潮、探索廢墟與 Boss 地城；遊戲內建 Modding 工具，玩家可自製地圖、任務與模組，EA 存檔保證可移轉至 1.0。2026 年 11 月 10 日搶先體驗上線，Launch 包含三個生態區、三名 Boss，以及多人合作語音支援；上線三週已累積 293 則 Steam 評論、特別好評 86%（持續成長中），Steam 台灣區現售 NT$ 348。**2026/11/5 官方路線圖**：2026 年 12 月推出修復補丁；2027 年春季新增「冰原峰脈（Ice Breaker Peaks）」生態區與德魯伊（Druid）職業（含寵物與農業系統）；2027 年夏季新增 NPC 任務系統、更深技能樹等；2027 年秋季目標推出 1.0 正式版（EA 預計約一年）。",
-      price: { current: "NT$ 348", original: "", discount: "", note: "", asOf: "2026-12-05", low: "NT$ 295", lowCut: "-15%", lowDate: "2026-11-10" },
+      reason: "D&D 與布蘭登．山德森《風暴光》宇宙世界觀啟發的開放世界合作生存建造遊戲。最多 8 人組隊在程序生成的魔法大陸上採集資源、建造要塞，並在週期性爆發的「魔法風暴（Stormwave）」中扺禦怪物浪潮、探索廢墟與 Boss 地城；遊戲內建 Modding 工具，玩家可自製地圖、任務與模組，EA 存檔保證可移轉至 1.0。2026 年 11 月 10 日搶先體驗上線，Launch 包含三個生態區、三名 Boss，以及多人合作語音支援；上線約四週已累積 311 則 Steam 評論、特別好評 87%（持續成長中），Steam 台灣區現售 NT$ 348；**2026/11/20 DLSS 修復更新**：修復 DLSS/DLAA 相關問題，並新增可關閉「建造穩定性（Build Stability）」限制的選項（部分玩家在 EA 首週遇到屋頂等建件被拒的問題）；含 33 項改善與 Bug 修復。**2026/11/5 官方路線圖**：2026 年 12 月推出修復補丁；2027 年春季新增「冰原峰脈（Ice Breaker Peaks）」生態區與德魯伊（Druid）職業（含寵物與農業系統）；2027 年夏季新增 NPC 任務系統、更深技能樹等；2027 年秋季目標推出 1.0 正式版（EA 預計約一年）。",
+      price: { current: "NT$ 348", original: "", discount: "", note: "", asOf: "2026-12-06", low: "NT$ 295", lowCut: "-15%", lowDate: "2026-11-10" },
       links: { steam: "https://store.steampowered.com/app/2826790/Stormforge/", official: "" }
     },
     {
@@ -1372,7 +1378,7 @@ window.GAMES_DATA = {
       added: "2026-12-03",
       rating: "特別好評（14,000+ 則）",
       reason: "Bolt Blaster Games 的子彈地獄合作 Roguelite——最多 4 名玩家同台施放魔法技能，以 Survivors 式放置弓殺流搭配 Roguelite 升級路線殲滅怪物浪潮，支援 1~4 人線上合作（PC/PS5）。自 2024 年 9 月搶先體驗以來累積超過 100 萬份銷量；2026 年 4 月 29 日 1.0 正式版上線（PC/PS5），Steam 整體特別好評（14,000+ 則）。截至 2026 年 12 月現以 -55% 特賣中（NT$ 105，原價 NT$ 235），是合作放置弓殺 Roguelite 中入手性價比極高的選擇；支援 PC/PS5 跨平台遊玩。",
-      price: { current: "NT$ 105", original: "NT$ 235", discount: "-55%", note: "", asOf: "2026-12-05", low: "", lowCut: "", lowDate: "" },
+      price: { current: "NT$ 105", original: "NT$ 235", discount: "-55%", note: "", asOf: "2026-12-06", low: "", lowCut: "", lowDate: "" },
       links: { steam: "https://store.steampowered.com/app/2904000/The_Spell_Brigade/", official: "" }
     },
     {
@@ -1389,7 +1395,7 @@ window.GAMES_DATA = {
       added: "2026-12-05",
       rating: "壓倒性好評 96%（23,747+ 則）；近 30 天 99%（4,436 則）",
       reason: "《深岩銀河》式合作採集作戰公式，披上西部奇幻外衣：1~4 名機器牛仔傭兵接受賞金任務、深入鬼魂礦場與荒野，六連發手槍與火球法術交互切換，組合元素法術打出連鎖效果。由 8 人工作室 Evil Raptor 開發，2026 年 4 月 28 日搶先體驗上線後首週即累積逾 19,500 則好評（96%），截至 2026 年 12 月共 23,747 則英語評論、壓倒性好評 96%（近 30 天高達 99%），銷量突破 50 萬份，是 2026 年合作 Roguelite 類中口碑最突出的新作之一。EA 計畫約 12 個月，1.0 正式版前將漲價；現售 NT$ 358。",
-      price: { current: "NT$ 358", original: "", discount: "", note: "", asOf: "2026-12-05", low: "", lowCut: "", lowDate: "" },
+      price: { current: "NT$ 358", original: "", discount: "", note: "", asOf: "2026-12-06", low: "", lowCut: "", lowDate: "" },
       links: { steam: "https://store.steampowered.com/app/3124540/Far_Far_West/", official: "" }
     }
   ]
