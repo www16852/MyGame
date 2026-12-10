@@ -125,12 +125,21 @@
       </div>
 
       <div class="card">
-        <h2>重訓菜單（一週兩次，都是全身大重量）</h2>
+        <h2>重訓菜單（不分化全身，一週兩次）</h2>
         <ul class="rules">
-          <li><b>重訓 A：</b>深蹲、臥推、槓鈴划船，各 3～4 組 × 5～8 下；加做棒式 3 組。</li>
-          <li><b>重訓 B：</b>硬拉（或羅馬尼亞硬拉）、肩推、引體向上（做不了就滑輪下拉），各 3～4 組 × 5～8 下；加做弓箭步 2～3 組。</li>
+          <li><b>不分化，兩次都練同一套全身：</b></li>
+          <li style="list-style:none;margin-left:-4px">
+            <ol style="margin:4px 0 0;padding-left:22px">
+              <li>深蹲　3～4 組 × 5～8 下</li>
+              <li>臥推　3～4 組 × 5～8 下</li>
+              <li>羅馬尼亞硬拉　3 組 × 6～8 下（一週兩次傳統硬拉太累，用 RDL 練後側）</li>
+              <li>槓鈴划船　3 組 × 6～8 下</li>
+              <li>引體向上（做不了就滑輪下拉）　3 組 × 6～10 下</li>
+              <li>肩推　2～3 組 × 6～8 下（時間不夠可以省略）</li>
+            </ol>
+          </li>
           <li><b>重量：</b>每組留 1～2 下的力氣（RPE 8～9），減脂期能維持原本重量就算成功，不用追求進步。</li>
-          <li><b>時間：</b>暖身 5～10 分鐘＋正式 40～50 分鐘就夠，不用加有氧。</li>
+          <li><b>時間：</b>暖身 5～10 分鐘＋正式 50～60 分鐘就夠，不用加有氧。</li>
           <li><b>想多消耗：</b>平常多走路就好（例如每天 7000～8000 步），比間歇輕鬆、也不會影響重訓恢復。</li>
           <li><b>訓練前 1.5～2 小時吃碳水＋蛋白質，</b>練完那餐碳水吃足。</li>
         </ul>
@@ -161,9 +170,9 @@
         <div class="form">
           <label for="start">開始日期</label><input type="date" id="start">
           <span class="hint">以這天所在的那一週當第 1 週</span>
-          <label for="trainA">重訓 A</label>
+          <label for="trainA">重訓日 1</label>
           <select id="trainA"><option value="1">週一</option><option value="2">週二</option><option value="3">週三</option><option value="4">週四</option><option value="5">週五</option><option value="6">週六</option><option value="0">週日</option></select>
-          <label for="trainB">重訓 B</label>
+          <label for="trainB">重訓日 2</label>
           <select id="trainB"><option value="1">週一</option><option value="2">週二</option><option value="3">週三</option><option value="4">週四</option><option value="5">週五</option><option value="6">週六</option><option value="0">週日</option></select>
           <span class="hint">兩次最好隔 2～3 天；其他日子會自動排（重訓隔天休息、極端日互相隔開）</span>
           <label for="sex">性別</label>
@@ -214,11 +223,10 @@ if ("trainDay" in cfg) { cfg.trainB = cfg.trainDay; cfg.trainA = (cfg.trainDay +
 // ───────── 四種日子 ─────────
 // 一週的排法（索引 = getDay()）：兩個重訓日 → 重訓隔天休息（吃法同一般日）
 // → 剩下的日子挑兩天當極端日，兩天要隔開；其餘一般日
-// 預設週三、週六重訓：一一般、二極端、三重訓A、四休息、五極端、六重訓B、日休息
+// 預設週三、週六重訓：一一般、二極端、三重訓、四休息、五極端、六重訓、日休息
 function weekLayout() {
   const L = Array(7).fill("normal");
-  L[cfg.trainA] = "trainA";
-  L[cfg.trainB] = "trainB";
+  L[cfg.trainA] = L[cfg.trainB] = "train";   // 不分化：兩天練同一套
   for (const t of [cfg.trainA, cfg.trainB]) if (L[(t + 1) % 7] === "normal") L[(t + 1) % 7] = "rest";
   const cand = [0, 1, 2, 3, 4, 5, 6].filter(d => L[d] === "normal");
   const isTrain = d => L[d].startsWith("train");
@@ -235,8 +243,6 @@ function weekLayout() {
   return L;
 }
 const TYPES = {
-  trainA:   { name: "訓練日 · 重訓 A", short: "重訓A", color: "var(--train)" },
-  trainB:   { name: "訓練日 · 重訓 B", short: "重訓B", color: "var(--train)" },
   train:    { name: "訓練日", short: "重訓", color: "var(--train)" },
   normal:   { name: "一般減脂日", short: "一般", color: "var(--normal)" },
   extreme:  { name: "極端加速日", short: "極端", color: "var(--extreme)" },
@@ -296,13 +302,9 @@ function plan(type, date) {
   const T = tdee(), W = cfg.weight;
   const water = `${(W * 35 / 1000).toFixed(1)}～${(W * 40 / 1000).toFixed(1)} L`;
   switch (type) {
-    case "trainA":
-    case "trainB":
     case "train": return {
       kcal: `${r10(T * .85)}～${r10(T * .9)}`, protein: `${Math.round(W * 2)} g`, window: "16:8", water,
-      todo: [type === "trainB" ? "重訓 B：硬拉（或羅馬尼亞硬拉）、肩推、引體向上，加弓箭步"
-               : type === "trainA" ? "重訓 A：深蹲、臥推、槓鈴划船，加棒式"
-               : "全身大重量多關節動作",
+      todo: ["全身重訓（不分化）：深蹲、臥推、羅馬尼亞硬拉、槓鈴划船、引體向上、肩推（菜單見下方）",
              "每組留 1～2 下力氣，能維持原本重量就好",
              "訓練前 1.5～2 小時吃碳水＋蛋白質；中高碳水、低脂"] };
     case "normal":
@@ -311,7 +313,7 @@ function plan(type, date) {
       todo: [
         ...(type === "rest" ? ["重訓隔天，休息讓肌肉恢復，散步可以"] : ["不用運動，多走路就好"]),
         // 跑步不排進固定行程：一般日、休息日想跑再跑，只避開重訓前一天
-        date && dayType(addDays(date, 1)).startsWith("train")
+        date && /train/i.test(dayType(addDays(date, 1)))
           ? "明天要重訓，今天先別跑間歇，留腿力給深蹲、硬拉"
           : "想跑的話可以跑一次跑走間歇（約 12 分鐘，見下方；可選）",
         "高蛋白、低碳水，油脂吃到 40～50 g（蛋黃、堅果、橄欖油、魚油）",
