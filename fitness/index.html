@@ -122,6 +122,7 @@
           <li><b>重量：</b>每組留 1～2 下的力氣（RPE 8～9），減脂期能維持原本重量就算成功，不用追求進步。</li>
           <li><b>時間：</b>暖身 5～10 分鐘＋正式 40～50 分鐘就夠，不用加有氧。</li>
           <li><b>想多消耗：</b>平常多走路就好（例如每天 7000～8000 步），比間歇輕鬆、也不會影響重訓恢復。</li>
+          <li><b>跑步（可選）：</b>一般日、休息日想跑就慢跑 3 公里，輕鬆配速、跑得時候聊得了天就對了。不要在極端日跑（容易頭暈），也不要在重訓前一天跑（隔天重量會掉）。今天能不能跑，最上面的待辦會提醒。</li>
           <li><b>訓練前 1.5～2 小時吃碳水＋蛋白質，</b>練完那餐碳水吃足。</li>
         </ul>
       </div>
@@ -241,7 +242,7 @@ const tdee = () => cfg.tdee || Math.round(bmr() * 1.375 / 10) * 10;   // 一週�
 const r10 = n => Math.round(n / 10) * 10;
 const prot = (lo, hi) => `${Math.round(cfg.weight * lo)}～${Math.round(cfg.weight * hi)} g`;
 
-function plan(type) {
+function plan(type, date) {
   const T = tdee(), W = cfg.weight;
   const water = `${(W * 35 / 1000).toFixed(1)}～${(W * 40 / 1000).toFixed(1)} L`;
   switch (type) {
@@ -259,6 +260,10 @@ function plan(type) {
       kcal: `${r10(T * .65)}～${r10(T * .7)}`, protein: `${Math.round(W * 2)} g`, window: "20:4 或一天一餐", water,
       todo: [
         ...(type === "rest" ? ["重訓隔天，休息讓肌肉恢復，散步可以"] : ["不用運動，多走路就好"]),
+        // 跑步不排進固定行程：一般日、休息日想跑再跑，只避開重訓前一天
+        date && dayType(addDays(date, 1)).startsWith("train")
+          ? "明天要重訓，今天先別跑步，留腿力給深蹲、硬拉"
+          : "想跑的話可以慢跑 3 公里（輕鬆配速、聊得了天，可選）",
         "高蛋白、低碳水，油脂吃到 40～50 g（蛋黃、堅果、橄欖油、魚油）",
         "水裡加少許海鹽，睡前補鎂"] };
     case "extreme": return {
@@ -283,7 +288,7 @@ function renderToday() {
       <div class="muted">可以先把右邊的身高體重填好，數字會自動算。</div>`;
     return;
   }
-  const type = dayType(now), t = TYPES[type], p = plan(type), k = keyOf(now);
+  const type = dayType(now), t = TYPES[type], p = plan(type, now), k = keyOf(now);
   el.style.setProperty("--c", t.color);
   el.innerHTML = `
     <div class="kind">今天 ${now.getMonth() + 1}/${now.getDate()}（${WEEK[now.getDay()]}）· 第 ${Math.floor(wk / 5) + 1} 輪第 ${wk % 5 + 1} 週</div>
