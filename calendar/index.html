@@ -24,7 +24,7 @@
     --lol: #a371f7;         /* 英雄聯盟世界賽 */
     --fav: #ff4d6d;         /* 世界賽：T1、CFO 的比賽 */
     --cpbl: #f0883e;        /* 中華職棒台灣大賽 */
-    --tft: #2fc6b4;         /* TFT Regional Finals */
+    --tft: #2fc6b4;         /* TFT（Regional Finals、Vegas 公開賽） */
     --apbc: #f778ba;        /* 亞冠賽 */
     --mlbpost: #7ee787;     /* MLB 其他隊的聯盟冠軍賽、世界大賽 */
     --radius: 10px;
@@ -170,7 +170,7 @@
       <button class="chip" data-layer="mlbpost" style="--c:var(--mlbpost)"><i></i>美聯冠軍賽・世界大賽</button>
       <button class="chip" data-layer="apbc" style="--c:var(--apbc)"><i></i>亞冠賽</button>
       <button class="chip" data-layer="cpbl" style="--c:var(--cpbl)"><i></i>台灣大賽</button>
-      <button class="chip" data-layer="tft" style="--c:var(--tft)"><i></i>TFT Regional Finals</button>
+      <button class="chip" data-layer="tft" style="--c:var(--tft)"><i></i>TFT</button>
       <button class="chip" data-layer="spring" style="--c:var(--spring)"><i></i>道奇春訓</button>
     </div>
     <div class="nav">
@@ -397,7 +397,7 @@ const manualEvents = [...cpblAsManual, ...(window.MANUAL_EVENTS || [])].map(m =>
   const winner = done ? (as > hs ? ta : hs > as ? tb : null) : null;
   return {
     id: m.id, raw: m, utc: twToUtc(m.tw), tbd: !!m.tbd,
-    layer: m.layer, src: MANUAL_SRC[m.layer] || m.layer, color: `var(--${m.layer})`, cls: m.fav ? `${m.layer} tw` : m.layer,
+    layer: m.layer, src: m.src || MANUAL_SRC[m.layer] || m.layer, color: `var(--${m.layer})`, cls: m.fav ? `${m.layer} tw` : m.layer,
     title: m.title || `${m.away} vs ${m.home}`,
     tag: `${m.tag}${m.ifNec ? "（必要時）" : ""}`, tagCls: "",
     done, maybe: m.ifNec && !done, cancel: !!m.cancel,

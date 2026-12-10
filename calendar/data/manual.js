@@ -23,6 +23,25 @@ window.MANUAL_EVENTS = [
     stream: "Twitch：teamfighttactics_tw",
   })),
 
+  // ── TFT Vegas 公開賽 2026（TFT Open，Las Vegas Convention Center，1024 人公開賽）──
+  // 來源：Riot「Convergence Fest: Everything You Need to Know」、Liquipedia（2026-12-10 查）
+  // 美西 PST = UTC-8 → 台灣時間 +16 小時；決賽官方只說約 PT 12:00～14:00 開打，先寫轉播開始時間
+  ...[
+    ["2026-12-12T04:00", "第一天", "第一輪", "1024 人分 128 桌各打 4 場，每桌前 2 名晉級（官方 PT 12/11 12:00 開打）"],
+    ["2026-12-13T04:00", "第二天", "第二～四輪", "第二輪 256 人、第三輪 128 人各打 3 場取每桌前 4；第四輪 64 人分 8 桌打 Checkmate，各桌冠軍進決賽（PT 12/12 12:00 開打）"],
+    ["2026-12-14T03:00", "第三天", "決賽", "8 人決賽 Checkmate（20 分後要吃雞才算贏，最多 8 場）；轉播 PT 11:00 開始，決賽約台灣 04:00～06:00 開打，等 Riftbound 北美賽打完"],
+  ].map(([tw, day, stage, note], i) => ({
+    id: "tft-vegas-" + i,
+    layer: "tft",
+    src: "TFT Vegas 公開賽",
+    tw,
+    title: `Vegas ${stage}`,
+    tag: `Vegas 公開賽 · ${day} · ${stage}`,
+    venue: "美國拉斯維加斯 Las Vegas Convention Center",
+    note,
+    stream: "Twitch：teamfighttactics、YouTube：@playtft",
+  })),
+
   // ── 2026 亞冠賽（第三屆亞洲職棒冠軍爭霸賽，東京巨蛋）──
   // 來源：Yahoo 運動、商業周刊、sgame.tw（2026-11 查）；先攻後攻官方還沒公布，各家寫法不一，
   // 所以只寫 title 不分客主（noSide）。季軍戰時間有一家寫 11:00，兩家寫 10:00，採 10:00。
