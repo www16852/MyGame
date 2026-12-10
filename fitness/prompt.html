@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+<title>減脂排程交接說明</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --panel: #161b22;
+    --cell: #11161d;
+    --line: #262d36;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #4c8dff;
+    --ok: #3fb950;
+  }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 14px/1.6 -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px 16px 40px; }
+  header { display: flex; align-items: baseline; gap: 8px 14px; flex-wrap: wrap; margin-bottom: 14px; }
+  h1 { font-size: 20px; margin: 0; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  button {
+    font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 8px; padding: 6px 14px; cursor: pointer;
+  }
+  button.ok { border-color: var(--ok); color: var(--ok); }
+  pre {
+    margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px; white-space: pre-wrap; word-break: break-word;
+    font: 13px/1.65 ui-monospace, SFMono-Regular, Menlo, "PingFang TC", monospace;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🔥 交接說明（給 AI 的 prompt）</h1>
+    <a href="./">← 回減脂排程</a>
+  </header>
+  <div class="bar">
+    <span class="muted">整段複製貼給其他 AI，它就知道這個計畫在幹嘛、哪些已經調整過。</span>
+    <button id="copy">複製全文</button>
+  </div>
+<pre id="prompt">你要接手協助我執行一份「減脂排程」。請先讀完以下背景，之後的建議都要符合這裡記錄的決定；要改動任何一條，先跟我確認。請用繁體中文回答。
+
+# 目的
+我想要一個「快速、稍微極端、但安全」的減脂計畫。重點是在熱量赤字很大的情況下守住肌肉、不掉代謝、不反彈。我有 16:8 和 24 小時斷食的經驗，身體已經習慣斷食。
+
+# 來源與演變
+- 最初版本來自我和 Gemini 的對話：熱量循環（類 PSMF 的極端日）＋一週一次重訓＋跑走間歇取代 3 公里慢跑，4 週一輪、第 5 週飲食休息。
+- 之後我跟 Claude 逐步調整成現在的版本（見下方「已做過的調整」）。
+
+# 現行計畫
+## 一週的四種日子
+1. 訓練日（每週 2 天）
+   - 熱量：TDEE 的 85～90%
+   - 蛋白質：體重 × 2.0 g
+   - 進食：16:8；中高碳水、低脂；訓練前 1.5～2 小時吃碳水＋蛋白質
+2. 一般減脂日（每週 3 天，其中重訓隔天的那天叫「休息日」）
+   - 熱量：TDEE 的 65～70%
+   - 蛋白質：體重 × 2.0 g
+   - 進食：20:4 或一天一餐；低碳水、油脂要吃到 40～50 g
+   - 「休息日」吃法和一般日完全一樣，只是排在重訓隔天、以恢復為主
+3. 極端加速日（每週 2 天，兩天要隔開）
+   - 熱量：600～800 kcal
+   - 蛋白質：100～120 g
+   - 進食：24 小時斷食，只吃一餐；零碳水、極低脂
+   - 這天不重訓、不跑間歇，散步可以
+4. 飲食休息期（每 5 週的第 5 週，整週 7 天）
+   - 熱量：TDEE 的 100%，多吃優質碳水
+   - 重訓照常；目的是讓瘦素、甲狀腺素恢復，避免代謝適應
+   - 體重上升 0.5～1 kg 多半是水分，屬正常
+
+## 一週排法（預設週三、週六重訓）
+週一 一般｜週二 極端｜週三 重訓｜週四 休息｜週五 極端｜週六 重訓｜週日 休息
+排程規則：重訓隔天一定是休息日（不排極端日）；兩個極端日互相隔開；剩下的是一般日。我可以改兩個重訓日是週幾，其他日子照規則自動重排。兩次重訓最好隔 2～3 天。
+
+## 重訓（不分化全身，兩次練同一套）
+1. 深蹲 3～4 組 × 5～8 下
+2. 臥推 3～4 組 × 5～8 下
+3. 羅馬尼亞硬拉 3 組 × 6～8 下（一週兩次傳統硬拉太累，所以用 RDL）
+4. 槓鈴划船 3 組 × 6～8 下
+5. 引體向上（做不了就滑輪下拉）3 組 × 6～10 下
+6. 肩推 2～3 組 × 6～8 下（時間不夠可省略）
+每組留 1～2 下力氣（RPE 8～9）；減脂期能維持原本重量就算成功。暖身 5～10 分鐘＋正式 50～60 分鐘。
+
+## 跑走間歇（可選，想跑再跑）
+- 可以跑：一般日、休息日
+- 不要跑：極端日（肝醣見底易頭暈）、重訓前一天（隔天重量會掉）
+- 做法：暖身 2～3 分鐘 → 衝刺 45 秒（約 8 分力）＋慢走 45 秒 × 6 組 → 收操 1～2 分鐘；累的話少做幾組也可以
+- 注意：我要的是「間歇跑」，不是慢跑
+
+## 吃什麼（我習慣吃健康餐盒）
+- 極端日（一餐，約 730 kcal、蛋白質約 109 g）：
+  健康餐盒雙份主菜（舒肥雞胸／蒸魚／蝦仁／瘦牛腱任選兩樣）、不要飯、青菜加倍（約 450 kcal、70 g）
+  ＋ 無糖豆漿 450 ml（150 kcal、15 g）＋ 乳清 1 匙或茶葉蛋 ×2（130 kcal、24 g）
+  醬汁另外放；避開炸的、滷的、鮭魚、雞腿（油脂高）
+- 訓練日（約 1960 kcal、蛋白質約 151 g，16:8 窗口內吃完）：
+  練前 1.5～2 小時：健康餐盒（雞胸＋白飯一碗＋青菜）550 kcal、40 g；香蕉 1 根 100 kcal
+  練後：健康餐盒加飯（瘦牛／去皮雞腿／魚＋白飯 1.5 碗＋青菜）750 kcal、45 g；無糖豆漿 450 ml 150 kcal、15 g
+  晚點：乳清 1 匙 130 kcal、24 g；無糖希臘優格 1 盒 130 kcal、12 g
+  再補：茶葉蛋 ×2 或地瓜 1 條 150 kcal、14 g
+  目標熱量差很多就增減白飯（一碗約 280 kcal）
+- 一般日：鐵板燒雙主餐（雞腿排＋菲力或魚排，少油少醬）＋雙份青菜＋蔥蛋，白飯減半或換無糖豆漿
+
+## 安全底線
+- 蛋白質一週平均每天體重 × 1.8～2.2 g
+- 一般日油脂 40～50 g（否則 2～3 週後易掉髮、皮膚乾、便秘、荷爾蒙失調）
+- 每天喝水 體重 × 35～40 ml，水裡加少許海鹽，睡前補鎂
+- 極端模式最多連續 4 週，第 5 週一定飲食休息
+- 頭暈、心悸、抽筋就停下來、補水補鹽、正常吃一餐；有血壓、血糖、心臟問題或在吃藥要先問醫生
+
+# 已做過的調整（不要改回去）
+1. 原本一週一次重訓＋兩天跑走間歇 → 我覺得間歇太累，改成一週兩次重訓
+2. 間歇沒有完全取消，改成「可選」，只在一般日、休息日想跑再跑
+3. 可選的跑步是「跑走間歇」，不是慢跑（曾被誤改成慢跑，已糾正）
+4. 極端日從超商組合改成「健康餐盒」；訓練日另外列出具體的飲食清單
+5. 重訓原本分 A／B 兩套 → 改成不分化，兩次練同一套全身
+6. 飲食休息期是整整一週（第 5 週）
+
+# 網頁（這份計畫的執行工具）
+- 網址：https://www16852.github.io/MyGame/fitness/
+- 原始碼：GitHub repo www16852/MyGame 的 fitness/index.html（單一 HTML，無外部套件；本頁是 fitness/prompt.html）
+- 功能：今天是哪種日子與當天熱量／蛋白質／待辦；極端日、訓練日的飲食清單可打勾並計算已吃多少；5 週週期表（點格子標記完成）；設定開始日期、兩個重訓日、性別、年齡、身高、體重、TDEE（不填就用 BMR × 1.375 估算）
+- 個人資料和打勾紀錄只存在瀏覽器 localStorage，頁面本身不含我的數據
+- 這頁不要加到 MyGame 首頁選單，我把它當獨立網站
+
+# 你可以幫我做的事
+- 依我的身高、體重、TDEE 把每天的熱量和蛋白質算成具體數字
+- 依體重變化（每 1～2 週）建議調整熱量
+- 換菜單、換動作時，維持上面的熱量、蛋白質目標和安全底線
+- 改網頁時同步更新這份交接說明</pre>
+</div>
+<script>
+document.getElementById("copy").onclick = async e => {
+  const btn = e.currentTarget, text = document.getElementById("prompt").textContent;
+  try { await navigator.clipboard.writeText(text); }
+  catch {
+    // 不支援 clipboard API 時退回選取文字
+    const r = document.createRange(); r.selectNodeContents(document.getElementById("prompt"));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand("copy");
+  }
+  btn.textContent = "已複製 ✓"; btn.classList.add("ok");
+  setTimeout(() => { btn.textContent = "複製全文"; btn.classList.remove("ok"); }, 2000);
+};
+</script>
+</body>
+</html>
