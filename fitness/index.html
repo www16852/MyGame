@@ -49,6 +49,16 @@
   .stat span { color: var(--muted); font-size: 12px; }
   .today ul { margin: 0; padding-left: 20px; }
   .today li + li { margin-top: 4px; }
+  .menu { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+  .menu h3 { font-size: 13px; color: var(--muted); font-weight: 500; margin: 0 0 8px; }
+  .menu label { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; cursor: pointer; }
+  .menu input { accent-color: var(--c); transform: translateY(1px); }
+  .menu label.got span { color: var(--dim); text-decoration: line-through; }
+  .menu .kc { margin-left: auto; color: var(--muted); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .menu .sum { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .menu-list { margin: 4px 0 0; padding-left: 20px; }
+  .menu-list li { font-size: 13px; }
+  .menu-list .kc { color: var(--muted); font-size: 12px; }
   .done-btn { margin-top: 12px; background: var(--cell); border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; cursor: pointer; }
   .done-btn[aria-pressed="true"] { border-color: var(--normal); color: var(--normal); }
 
@@ -167,11 +177,10 @@
       </div>
 
       <div class="card">
-        <h2>外食範例</h2>
-        <ul class="rules">
+        <h2>吃什麼</h2>
+        <div id="menus"></div>
+        <ul class="rules" style="margin-top:12px">
           <li><b>一般日（一天一餐／20:4）：</b>鐵板燒雙主餐（雞腿排＋菲力或魚排，少油少醬）＋雙份青菜＋蔥蛋，白飯減半或換無糖豆漿。</li>
-          <li><b>極端日（超商一餐）：</b>舒肥雞胸 ×2 ＋ 茶葉蛋 ×2 ＋ 無糖高纖豆漿 ＋ 生菜沙拉（和風醬減半），約 650 kcal、蛋白質破 100g。</li>
-          <li><b>訓練日：</b>訓練前 1.5～2 小時吃碳水＋蛋白質，練完那餐碳水吃足。</li>
         </ul>
       </div>
 
@@ -248,6 +257,35 @@ function weekIndex(date) {
   return diff < 0 ? null : diff;
 }
 
+// ───────── 菜單（數字是大概值，各家餐盒會有差） ─────────
+const MENUS = {
+  extreme: {
+    title: "極端日：健康餐盒一餐",
+    tip: "點餐盒時：主菜選兩份蛋白質、飯換成加倍青菜、醬汁另外放；避開炸的、滷的、鮭魚和雞腿（油脂高）。",
+    items: [
+      ["健康餐盒：雙份主菜（舒肥雞胸／蒸魚／蝦仁／瘦牛腱任選兩樣），不要飯，青菜加倍", 450, 70],
+      ["無糖豆漿 450 ml", 150, 15],
+      ["乳清蛋白 1 匙（或茶葉蛋 ×2）", 130, 24],
+    ],
+  },
+  train: {
+    title: "訓練日：吃足碳水的一天（16:8 窗口內吃完）",
+    tip: "目標熱量比這份清單多或少，就增減白飯：一碗飯約 280 kcal。",
+    items: [
+      ["練前 1.5～2 小時：健康餐盒（雞胸＋白飯一碗＋青菜）", 550, 40],
+      ["練前：香蕉 1 根", 100, 1],
+      ["練後：健康餐盒加飯（瘦牛／去皮雞腿／魚＋白飯 1.5 碗＋青菜）", 750, 45],
+      ["練後：無糖豆漿 450 ml", 150, 15],
+      ["晚點：乳清蛋白 1 匙", 130, 24],
+      ["晚點：無糖希臘優格 1 盒", 130, 12],
+      ["再補：茶葉蛋 ×2（或地瓜 1 條，想多點碳水就選地瓜）", 150, 14],
+    ],
+  },
+};
+const menuOf = type => type === "extreme" ? MENUS.extreme : type.startsWith("train") ? MENUS.train : null;
+const sumOf = m => m.items.reduce((a, [, k, p]) => [a[0] + k, a[1] + p], [0, 0]);
+let ate = store.get("ate", {});   // { "YYYY-MM-DD": [已吃的項目索引] }
+
 // ───────── 數字 ─────────
 const bmr = () => 10 * cfg.weight + 6.25 * cfg.height - 5 * cfg.age + (cfg.sex === "m" ? 5 : -161);
 const tdee = () => cfg.tdee || Math.round(bmr() * 1.375 / 10) * 10;   // 一週兩練 ≈ 輕度活動
@@ -280,7 +318,7 @@ function plan(type, date) {
         "水裡加少許海鹽，睡前補鎂"] };
     case "extreme": return {
       kcal: "600～800", protein: "100～120 g", window: "24 小時斷食，只吃一餐", water,
-      todo: ["一餐純蛋白＋大量深色蔬菜，零碳水、極低脂（雞胸、水煮蛋、無糖豆漿、乳清、清蒸魚）",
+      todo: ["一餐健康餐盒：雙份蛋白質、不要飯、青菜加倍（清單在下面）",
              "不要重訓或做激烈運動，散步可以",
              "電解質一定要補：水加鹽、睡前補鎂；頭暈心悸就正常吃一餐"] };
     default: return {
@@ -312,8 +350,30 @@ function renderToday() {
       <div class="stat"><b>${p.water}</b><span>喝水</span></div>
     </div>
     <ul>${p.todo.map(s => `<li>${s}</li>`).join("")}</ul>
+    ${menuHTML(type, k)}
     <button class="done-btn" id="doneBtn" aria-pressed="${!!done[k]}">${done[k] ? "✓ 今天完成了" : "標記今天完成"}</button>`;
   document.getElementById("doneBtn").onclick = () => toggle(k);
+  el.querySelectorAll(".menu input").forEach(cb => cb.onchange = () => {
+    const set = new Set(ate[k] || []);
+    cb.checked ? set.add(+cb.dataset.i) : set.delete(+cb.dataset.i);
+    ate = Object.fromEntries(Object.entries(ate).filter(([d]) => d >= keyOf(addDays(new Date(), -14))));  // 只留兩週
+    ate[k] = [...set];
+    store.set("ate", ate);
+    renderToday();
+  });
+}
+
+// 今天的菜單打勾清單（只有極端日、訓練日有）
+function menuHTML(type, k) {
+  const m = menuOf(type);
+  if (!m) return "";
+  const got = new Set(ate[k] || []);
+  const [kc, pr] = sumOf(m);
+  const [gk, gp] = m.items.reduce((a, [, k2, p2], i) => got.has(i) ? [a[0] + k2, a[1] + p2] : a, [0, 0]);
+  return `<div class="menu"><h3>今天吃什麼（吃完打勾）</h3>
+    ${m.items.map(([name, k2, p2], i) => `<label class="${got.has(i) ? "got" : ""}">
+      <input type="checkbox" data-i="${i}" ${got.has(i) ? "checked" : ""}><span>${name}</span><span class="kc">${k2} kcal · ${p2} g</span></label>`).join("")}
+    <div class="sum">已吃 ${gk} / ${kc} kcal · 蛋白質 ${gp} / ${pr} g　·　${m.tip}</div></div>`;
 }
 
 function renderWeeks() {
@@ -370,7 +430,16 @@ function toggle(k) {
   render();
 }
 
-function render() { renderToday(); renderWeeks(); renderTypes(); }
+function renderMenus() {
+  document.getElementById("menus").innerHTML = [MENUS.extreme, MENUS.train].map(m => {
+    const [kc, pr] = sumOf(m);
+    return `<div style="margin-bottom:12px"><b>${m.title}</b>　<span class="muted" style="font-size:12px">約 ${kc} kcal · 蛋白質 ${pr} g</span>
+      <ul class="menu-list">${m.items.map(([n, k, p]) => `<li>${n} <span class="kc">${k} kcal · ${p} g</span></li>`).join("")}</ul>
+      <div class="muted" style="font-size:12px;margin-top:4px">${m.tip}</div></div>`;
+  }).join("");
+}
+
+function render() { renderToday(); renderWeeks(); renderTypes(); renderMenus(); }
 
 // ───────── 設定表單 ─────────
 const ids = ["start", "trainA", "trainB", "sex", "age", "height", "weight", "tdee"];
