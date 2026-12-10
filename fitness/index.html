@@ -97,7 +97,7 @@
 <div class="wrap">
   <header>
     <h1>🔥 減脂排程</h1>
-    <small>熱量循環 ＋ 一週一練 ＋ 跑走間歇　·　4 週一輪，第 5 週飲食休息</small>
+    <small>熱量循環 ＋ 一週兩練　·　4 週一輪，第 5 週飲食休息</small>
   </header>
 
   <div class="grid">
@@ -115,14 +115,14 @@
       </div>
 
       <div class="card">
-        <h2>跑走間歇（取代 3 公里慢跑，約 12 分鐘）</h2>
+        <h2>重訓菜單（一週兩次，都是全身大重量）</h2>
         <ul class="rules">
-          <li><b>暖身 2～3 分鐘：</b>快走 1 分鐘＋輕鬆慢跑 1～2 分鐘，加抬膝、踢臀、轉腳踝。不要冷機直接衝，高赤字下膕繩肌很容易拉傷。</li>
-          <li><b>主訓練 6 組：</b>衝刺 45 秒（約 8 分力，很喘但姿勢不變形）＋ 慢走 45 秒（不要停下來站著）。操場一圈 400m 的話，75～90 秒跑完一圈、做 4 組。</li>
-          <li><b>跑步機：</b>13～15 km/h 跑 45 秒、降到 4.5 km/h 走 45 秒；或衝 50 秒後扶穩把手跳上兩側踏板休息 40 秒。</li>
-          <li><b>收操 1～2 分鐘：</b>緩走讓心率降下來。</li>
-          <li><b>強度標準：</b>衝刺時喘到講話會斷句（約最大心率 80～90%）。</li>
-          <li><b>避雷：</b>不要排在極端日（肝醣見底容易頭暈）、不要排在重訓前一天；最好在進食後 2～3 小時跑，或斷食末段跑完馬上吃。</li>
+          <li><b>重訓 A：</b>深蹲、臥推、槓鈴划船，各 3～4 組 × 5～8 下；加做棒式 3 組。</li>
+          <li><b>重訓 B：</b>硬拉（或羅馬尼亞硬拉）、肩推、引體向上（做不了就滑輪下拉），各 3～4 組 × 5～8 下；加做弓箭步 2～3 組。</li>
+          <li><b>重量：</b>每組留 1～2 下的力氣（RPE 8～9），減脂期能維持原本重量就算成功，不用追求進步。</li>
+          <li><b>時間：</b>暖身 5～10 分鐘＋正式 40～50 分鐘就夠，不用加有氧。</li>
+          <li><b>想多消耗：</b>平常多走路就好（例如每天 7000～8000 步），比間歇輕鬆、也不會影響重訓恢復。</li>
+          <li><b>訓練前 1.5～2 小時吃碳水＋蛋白質，</b>練完那餐碳水吃足。</li>
         </ul>
       </div>
 
@@ -138,12 +138,11 @@
         <div class="form">
           <label for="start">開始日期</label><input type="date" id="start">
           <span class="hint">以這天所在的那一週當第 1 週</span>
-          <label for="trainDay">重訓日</label>
-          <select id="trainDay">
-            <option value="1">週一</option><option value="2">週二</option><option value="3">週三</option>
-            <option value="4">週四</option><option value="5">週五</option><option value="6">週六</option><option value="0">週日</option>
-          </select>
-          <span class="hint">其他日子會跟著重訓日自動排</span>
+          <label for="trainA">重訓 A</label>
+          <select id="trainA"><option value="1">週一</option><option value="2">週二</option><option value="3">週三</option><option value="4">週四</option><option value="5">週五</option><option value="6">週六</option><option value="0">週日</option></select>
+          <label for="trainB">重訓 B</label>
+          <select id="trainB"><option value="1">週一</option><option value="2">週二</option><option value="3">週三</option><option value="4">週四</option><option value="5">週五</option><option value="6">週六</option><option value="0">週日</option></select>
+          <span class="hint">兩次最好隔 2～3 天；其他日子會自動排（重訓隔天休息、極端日互相隔開）</span>
           <label for="sex">性別</label>
           <select id="sex"><option value="m">男</option><option value="f">女</option></select>
           <label for="age">年齡</label><input type="number" id="age" min="15" max="90" inputmode="numeric">
@@ -184,17 +183,39 @@ const store = {
   set(k, v) { try { localStorage.setItem("fit-" + k, JSON.stringify(v)); } catch {} },
 };
 const cfg = Object.assign(
-  { start: keyOf(mondayOf(new Date())), trainDay: 6, sex: "m", age: 30, height: 172, weight: 75, tdee: null },
+  { start: keyOf(mondayOf(new Date())), trainA: 3, trainB: 6, sex: "m", age: 30, height: 172, weight: 75, tdee: null },
   store.get("cfg", {}));
 let done = store.get("done", {});
+// 舊版只有一個重訓日（trainDay）→ 換成兩個：原本那天當 B，往前 3 天當 A
+if ("trainDay" in cfg) { cfg.trainB = cfg.trainDay; cfg.trainA = (cfg.trainDay + 4) % 7; delete cfg.trainDay; store.set("cfg", cfg); }
 
 // ───────── 四種日子 ─────────
-// 以重訓日為基準：重訓 → 休息 → 間歇 → 極端 → 一般 → 間歇 → 極端 → 下一次重訓
-// （= 原本「週六重訓」的範例：一間歇、二極端、三一般、四間歇、五極端、六重訓、日休息）
-const CYCLE = ["train", "rest", "interval", "extreme", "normal", "interval", "extreme"];
+// 一週的排法（索引 = getDay()）：兩個重訓日 → 重訓隔天休息（吃法同一般日）
+// → 剩下的日子挑兩天當極端日，兩天要隔開；其餘一般日
+// 預設週三、週六重訓：一一般、二極端、三重訓A、四休息、五極端、六重訓B、日休息
+function weekLayout() {
+  const L = Array(7).fill("normal");
+  L[cfg.trainA] = "trainA";
+  L[cfg.trainB] = "trainB";
+  for (const t of [cfg.trainA, cfg.trainB]) if (L[(t + 1) % 7] === "normal") L[(t + 1) % 7] = "rest";
+  const cand = [0, 1, 2, 3, 4, 5, 6].filter(d => L[d] === "normal");
+  const isTrain = d => L[d].startsWith("train");
+  let best = null;
+  for (const x of cand) for (const y of cand) {
+    if (y <= x) continue;
+    const dist = Math.min(y - x, 7 - (y - x));
+    if (dist < 2) continue;
+    const score = dist * 10 + [x, y].filter(d => isTrain((d + 1) % 7)).length;
+    if (!best || score > best.score) best = { x, y, score };
+  }
+  if (best) L[best.x] = L[best.y] = "extreme";
+  else if (cand.length) L[cand[0]] = "extreme";   // 重訓日排太擠，只排得下一天
+  return L;
+}
 const TYPES = {
-  train:    { name: "訓練日",     short: "重訓", color: "var(--train)" },
-  interval: { name: "一般減脂日 ＋ 間歇", short: "間歇", color: "var(--normal)" },
+  trainA:   { name: "訓練日 · 重訓 A", short: "重訓A", color: "var(--train)" },
+  trainB:   { name: "訓練日 · 重訓 B", short: "重訓B", color: "var(--train)" },
+  train:    { name: "訓練日", short: "重訓", color: "var(--train)" },
   normal:   { name: "一般減脂日", short: "一般", color: "var(--normal)" },
   extreme:  { name: "極端加速日", short: "極端", color: "var(--extreme)" },
   rest:     { name: "休息日（吃法同一般日）", short: "休息", color: "var(--rest)" },
@@ -204,8 +225,8 @@ const TYPES = {
 
 function dayType(date) {
   const wk = weekIndex(date);
-  const base = CYCLE[(date.getDay() - cfg.trainDay + 7) % 7];
-  if (wk != null && wk % 5 === 4) return base === "train" ? "brkTrain" : "brk";
+  const base = weekLayout()[date.getDay()];
+  if (wk != null && wk % 5 === 4) return base.startsWith("train") ? "brkTrain" : "brk";
   return base;
 }
 // 從開始那週算起的第幾週（0 起算）；開始日以前回傳 null
@@ -216,7 +237,7 @@ function weekIndex(date) {
 
 // ───────── 數字 ─────────
 const bmr = () => 10 * cfg.weight + 6.25 * cfg.height - 5 * cfg.age + (cfg.sex === "m" ? 5 : -161);
-const tdee = () => cfg.tdee || Math.round(bmr() * 1.375 / 10) * 10;   // 一週一練 ≈ 輕度活動
+const tdee = () => cfg.tdee || Math.round(bmr() * 1.375 / 10) * 10;   // 一週兩練 ≈ 輕度活動
 const r10 = n => Math.round(n / 10) * 10;
 const prot = (lo, hi) => `${Math.round(cfg.weight * lo)}～${Math.round(cfg.weight * hi)} g`;
 
@@ -224,29 +245,31 @@ function plan(type) {
   const T = tdee(), W = cfg.weight;
   const water = `${(W * 35 / 1000).toFixed(1)}～${(W * 40 / 1000).toFixed(1)} L`;
   switch (type) {
+    case "trainA":
+    case "trainB":
     case "train": return {
       kcal: `${r10(T * .85)}～${r10(T * .9)}`, protein: `${Math.round(W * 2)} g`, window: "16:8", water,
-      todo: ["大重量多關節全身：深蹲、硬拉（或羅馬尼亞硬拉）、臥推、划船／引體向上，不要練輕重量或只做有氧",
-             "訓練前 1.5～2 小時吃碳水＋蛋白質，確保力竭組推得動",
-             "中高碳水、低脂；練完想加碼可以做一次跑走間歇當收尾"] };
-    case "interval":
+      todo: [type === "trainB" ? "重訓 B：硬拉（或羅馬尼亞硬拉）、肩推、引體向上，加弓箭步"
+               : type === "trainA" ? "重訓 A：深蹲、臥推、槓鈴划船，加棒式"
+               : "全身大重量多關節動作",
+             "每組留 1～2 下力氣，能維持原本重量就好",
+             "訓練前 1.5～2 小時吃碳水＋蛋白質；中高碳水、低脂"] };
     case "normal":
     case "rest": return {
       kcal: `${r10(T * .65)}～${r10(T * .7)}`, protein: `${Math.round(W * 2)} g`, window: "20:4 或一天一餐", water,
       todo: [
-        ...(type === "interval" ? ["跑走間歇 6 組（見下方），進食後 2～3 小時跑，或斷食末段跑完馬上吃"] : []),
-        ...(type === "rest" ? ["完全休息，讓重訓後的肌肉恢復"] : []),
+        ...(type === "rest" ? ["重訓隔天，休息讓肌肉恢復，散步可以"] : ["不用運動，多走路就好"]),
         "高蛋白、低碳水，油脂吃到 40～50 g（蛋黃、堅果、橄欖油、魚油）",
         "水裡加少許海鹽，睡前補鎂"] };
     case "extreme": return {
       kcal: "600～800", protein: "100～120 g", window: "24 小時斷食，只吃一餐", water,
       todo: ["一餐純蛋白＋大量深色蔬菜，零碳水、極低脂（雞胸、水煮蛋、無糖豆漿、乳清、清蒸魚）",
-             "不要做高強度間歇或衝刺，散步可以",
+             "不要重訓或做激烈運動，散步可以",
              "電解質一定要補：水加鹽、睡前補鎂；頭暈心悸就正常吃一餐"] };
     default: return {
       kcal: `${r10(T)}`, protein: prot(1.8, 2.2), window: "正常三餐或 16:8", water,
       todo: ["熱量拉回 TDEE 100%，多吃優質碳水，讓瘦素和甲狀腺素恢復",
-             ...(type === "brkTrain" ? ["重訓照常，維持大重量"] : ["間歇可做可不做"]),
+             ...(type === "brkTrain" ? ["重訓照常，維持大重量"] : []),
              "這週結束再決定要不要開下一輪"] };
   }
 }
@@ -302,8 +325,8 @@ function renderWeeks() {
 function renderTypes() {
   const T = tdee();
   const rows = [
-    ["train", "每週 1 天", "保住訓練強度、給肌肉「還要用」的訊號"],
-    ["normal", "每週 4 天（含 2 天間歇、1 天休息）", "穩定製造赤字，維持精神與日常活動量"],
+    ["train", "每週 2 天", "保住訓練強度、給肌肉「還要用」的訊號"],
+    ["normal", "每週 3 天（含重訓隔天的休息日）", "穩定製造赤字，維持精神與日常活動量"],
     ["extreme", "每週 2 天，要隔開", "類似 PSMF：全速燒脂，用純蛋白守住肌肉"],
     ["brk", "第 5 週整週", "熱量拉回 100%，恢復荷爾蒙，避免代謝適應"],
   ];
@@ -319,7 +342,7 @@ function renderTypes() {
     `<b>蛋白質：</b>一週平均每天 ${prot(1.8, 2.2)}（體重 × 1.8～2.2）。`,
     `<b>油脂：</b>一般減脂日要吃到 40～50 g，不然 2～3 週後容易掉髮、皮膚乾、便秘、荷爾蒙失調。`,
     `<b>水與電解質：</b>每天 ${(cfg.weight * 35 / 1000).toFixed(1)}～${(cfg.weight * 40 / 1000).toFixed(1)} L（體重 × 35～40 ml），水裡加少許海鹽或玫瑰鹽，睡前補鎂。`,
-    `<b>重訓：</b>一週那一次只做大重量多關節動作，這天不能偷懶。`,
+    `<b>重訓：</b>一週兩次都做大重量多關節動作，減脂期能守住重量就是守住肌肉。`,
     `<b>週期上限：</b>極端模式最多連做 4 週，第 5 週一定要飲食休息。`,
   ].map(s => `<li>${s}</li>`).join("");
 }
@@ -333,7 +356,7 @@ function toggle(k) {
 function render() { renderToday(); renderWeeks(); renderTypes(); }
 
 // ───────── 設定表單 ─────────
-const ids = ["start", "trainDay", "sex", "age", "height", "weight", "tdee"];
+const ids = ["start", "trainA", "trainB", "sex", "age", "height", "weight", "tdee"];
 for (const id of ids) {
   const el = document.getElementById(id);
   el.value = cfg[id] ?? "";
