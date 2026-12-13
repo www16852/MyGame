@@ -59,6 +59,11 @@
   .menu-list { margin: 4px 0 0; padding-left: 20px; }
   .menu-list li { font-size: 13px; }
   .menu-list .kc { color: var(--muted); font-size: 12px; }
+  .swap-btn { margin-left: 8px; background: var(--cell); border: 1px solid var(--line); border-radius: 6px; padding: 1px 8px; font-size: 12px; cursor: pointer; color: var(--text); }
+  .swap-btn:hover { border-color: var(--c); }
+  details.set { margin: 2px 0; }
+  details.set summary { cursor: pointer; font-size: 13px; }
+  details.set .kc { color: var(--muted); font-size: 12px; }
   .done-btn { margin-top: 12px; background: var(--cell); border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; cursor: pointer; }
   .done-btn[aria-pressed="true"] { border-color: var(--normal); color: var(--normal); }
 
@@ -189,9 +194,6 @@
       <div class="card">
         <h2>吃什麼</h2>
         <div id="menus"></div>
-        <ul class="rules" style="margin-top:12px">
-          <li><b>一般日（一天一餐／20:4）：</b>鐵板燒雙主餐（雞腿排＋菲力或魚排，少油少醬）＋雙份青菜＋蔥蛋，白飯減半或換無糖豆漿。</li>
-        </ul>
       </div>
 
       <p class="warn">有血壓、血糖、心臟方面的狀況或正在吃藥，先問過醫生再做極端日。執行中出現頭暈、心悸、抽筋，先停下來、補水補鹽、正常吃一餐。</p>
@@ -288,8 +290,85 @@ const MENUS = {
       ["再補：茶葉蛋 ×2（或地瓜 1 條，想多點碳水就選地瓜）", 150, 14],
     ],
   },
+  // 一般日／休息日：好幾套輪著吃，每天自動排一套，吃膩了按「換一套」
+  // 每套約 1450～1560 kcal、蛋白質約 135～155 g，低碳水、油脂有吃到（魚、蛋、堅果）
+  normal: {
+    title: "一般日／休息日：20:4 窗口內吃完，一主餐＋一加餐",
+    tip: "目標熱量比這份清單多或少，就增減堅果或白飯：堅果一小把約 120 kcal、白飯半碗約 140 kcal。",
+    sets: [
+      { name: "鐵板燒", items: [
+        ["主餐：鐵板燒雙主餐（去皮雞腿排＋菲力或魚排，少油少醬）", 750, 75],
+        ["主餐：雙份青菜＋蔥蛋", 250, 12],
+        ["主餐：白飯半碗（或換無糖豆漿 450 ml）", 140, 3],
+        ["加餐：乳清蛋白 1 匙＋無糖希臘優格 1 盒", 260, 36],
+        ["加餐：茶葉蛋 ×2", 150, 14],
+      ] },
+      { name: "清湯火鍋", items: [
+        ["主餐：昆布／蔬菜清湯鍋＋雙份肉盤（牛肉＋雞肉）", 700, 70],
+        ["主餐：加點海鮮盤（蝦、蛤蜊、魚片）", 180, 30],
+        ["主餐：菜盤吃完，打 1 顆蛋；不吃火鍋料、餃類、冬粉", 190, 11],
+        ["主餐：沾醬用蔥蒜醬油＋蘿蔔泥，不加沙茶", 30, 0],
+        ["加餐：乳清蛋白 1 匙＋無糖豆漿 450 ml", 280, 39],
+        ["加餐：無調味堅果一小把", 120, 4],
+      ] },
+      { name: "自助餐", items: [
+        ["主餐：主菜兩樣（去皮雞腿＋煎魚，不要炸的、勾芡的）", 600, 65],
+        ["主餐：荷包蛋或滷蛋 ×2", 150, 13],
+        ["主餐：青菜三樣（挑沒泡在油裡的）＋豆腐或豆干一份", 300, 21],
+        ["主餐：白飯 1/3 碗", 90, 2],
+        ["加餐：乳清蛋白 1 匙＋無糖希臘優格 1 盒", 260, 36],
+        ["加餐：無調味堅果一小把", 120, 4],
+      ] },
+      { name: "牛排館", items: [
+        ["主餐：沙朗或菲力 10 oz（醬另外放，配菜換花椰菜／蘑菇）", 650, 72],
+        ["主餐：沙拉吧：生菜＋水煮蛋 ×2＋雞胸片，淋油醋醬", 250, 22],
+        ["主餐：清湯（不要濃湯、麵包、薯泥）", 50, 2],
+        ["加餐：乳清蛋白 1 匙＋無糖豆漿 450 ml", 280, 39],
+        ["加餐：無糖希臘優格 1 盒＋無調味堅果一小把", 250, 16],
+      ] },
+      { name: "雙健康餐盒", items: [
+        ["第一餐：健康餐盒（舒肥雞胸＋雞蛋＋青菜，飯換地瓜半條）", 550, 50],
+        ["第二餐：健康餐盒（鹽烤鯖魚或去皮雞腿＋青菜，不要飯）", 600, 45],
+        ["無糖豆漿 450 ml", 150, 15],
+        ["乳清蛋白 1 匙", 130, 24],
+        ["無調味堅果一小把", 120, 4],
+      ] },
+      { name: "日式定食", items: [
+        ["主餐：鹽烤鯖魚定食（白飯只吃半碗，味噌湯、小菜照吃）", 640, 38],
+        ["主餐：加點生魚片拼盤或雞肉串（鹽味）", 200, 35],
+        ["主餐：加點溫泉蛋＋鹽味毛豆", 230, 20],
+        ["加餐：乳清蛋白 1 匙＋無糖豆漿 450 ml", 280, 39],
+        ["加餐：無糖希臘優格 1 盒", 130, 12],
+      ] },
+      { name: "米線／河粉", items: [
+        ["主餐：牛肉河粉或酸辣米線（加點一份肉，粉只吃一半，湯少喝）", 520, 45],
+        ["主餐：加點涼拌雞絲或越式烤雞（不要炸春捲）", 250, 30],
+        ["加餐：乳清蛋白 1 匙＋無糖豆漿 450 ml", 280, 39],
+        ["加餐：無糖希臘優格 1 盒＋無調味堅果一小把", 250, 16],
+        ["加餐：茶葉蛋 ×2", 150, 14],
+      ] },
+      { name: "超商組合（懶得出門）", items: [
+        ["舒肥雞胸 ×2", 280, 50],
+        ["茶葉蛋 ×3", 225, 21],
+        ["鹽味毛豆 1 盒＋生菜沙拉（和風醬）", 330, 25],
+        ["高蛋白豆漿或鮮乳 1 瓶", 200, 20],
+        ["無糖希臘優格 1 盒", 130, 12],
+        ["無調味堅果 1 小包＋烤地瓜半條", 310, 7],
+      ] },
+    ],
+  },
 };
-const menuOf = type => type === "extreme" ? MENUS.extreme : type.startsWith("train") ? MENUS.train : null;
+let pick = store.get("pick", {});   // { "YYYY-MM-DD": 一般日選了第幾套 }
+const isNormalDay = type => type === "normal" || type === "rest";
+// 沒手動換過就依日期輪：連續的一般日會吃到不同套
+const setIdx = k => k in pick ? pick[k] % MENUS.normal.sets.length
+  : Math.round(parseDay(k) / 864e5) % MENUS.normal.sets.length;
+const normalMenu = k => {
+  const i = setIdx(k), s = MENUS.normal.sets[i];
+  return { title: MENUS.normal.title, tip: MENUS.normal.tip, items: s.items, setName: s.name, setNo: i };
+};
+const menuOf = (type, k) => type === "extreme" ? MENUS.extreme : type.startsWith("train") ? MENUS.train
+  : isNormalDay(type) && k ? normalMenu(k) : null;
 const sumOf = m => m.items.reduce((a, [, k, p]) => [a[0] + k, a[1] + p], [0, 0]);
 let ate = store.get("ate", {});   // { "YYYY-MM-DD": [已吃的項目索引] }
 
@@ -317,7 +396,7 @@ function plan(type, date) {
         date && /train/i.test(dayType(addDays(date, 1)))
           ? "明天要重訓，今天先別跑間歇，留腿力給深蹲、硬拉"
           : "想跑的話可以跑一次跑走間歇（約 12 分鐘，見下方；可選）",
-        "高蛋白、低碳水，油脂吃到 40～50 g（蛋黃、堅果、橄欖油、魚油）",
+        "高蛋白、低碳水，油脂吃到 40～50 g（蛋黃、堅果、橄欖油、魚油）；吃什麼看下面，吃膩可以換一套",
         "水裡加少許海鹽，睡前補鎂"] };
     case "extreme": return {
       kcal: "600～800", protein: "100～120 g", window: "24 小時斷食，只吃一餐", water,
@@ -364,16 +443,28 @@ function renderToday() {
     store.set("ate", ate);
     renderToday();
   });
+  const swap = document.getElementById("swapSet");
+  if (swap) swap.onclick = () => {
+    const n = MENUS.normal.sets.length;
+    pick = Object.fromEntries(Object.entries(pick).filter(([d]) => d >= keyOf(addDays(new Date(), -14))));
+    pick[k] = (setIdx(k) + 1) % n;
+    delete ate[k];   // 換了一套，打勾的項目跟著清掉
+    store.set("pick", pick); store.set("ate", ate);
+    renderToday();
+  };
 }
 
-// 今天的菜單打勾清單（只有極端日、訓練日有）
+// 今天的菜單打勾清單（極端日、訓練日、一般日／休息日；飲食休息期沒有）
 function menuHTML(type, k) {
-  const m = menuOf(type);
+  const m = menuOf(type, k);
   if (!m) return "";
   const got = new Set(ate[k] || []);
   const [kc, pr] = sumOf(m);
   const [gk, gp] = m.items.reduce((a, [, k2, p2], i) => got.has(i) ? [a[0] + k2, a[1] + p2] : a, [0, 0]);
-  return `<div class="menu"><h3>今天吃什麼（吃完打勾）</h3>
+  const head = m.setName
+    ? `今天吃：${m.setName}（吃完打勾）<button class="swap-btn" id="swapSet" title="吃膩了就換下一套">🔄 換一套（${m.setNo + 1}/${MENUS.normal.sets.length}）</button>`
+    : "今天吃什麼（吃完打勾）";
+  return `<div class="menu"><h3>${head}</h3>
     ${m.items.map(([name, k2, p2], i) => `<label class="${got.has(i) ? "got" : ""}">
       <input type="checkbox" data-i="${i}" ${got.has(i) ? "checked" : ""}><span>${name}</span><span class="kc">${k2} kcal · ${p2} g</span></label>`).join("")}
     <div class="sum">已吃 ${gk} / ${kc} kcal · 蛋白質 ${gp} / ${pr} g　·　${m.tip}</div></div>`;
@@ -434,12 +525,18 @@ function toggle(k) {
 }
 
 function renderMenus() {
+  const list = items => `<ul class="menu-list">${items.map(([n, k, p]) => `<li>${n} <span class="kc">${k} kcal · ${p} g</span></li>`).join("")}</ul>`;
+  const N = MENUS.normal;
   document.getElementById("menus").innerHTML = [MENUS.extreme, MENUS.train].map(m => {
     const [kc, pr] = sumOf(m);
     return `<div style="margin-bottom:12px"><b>${m.title}</b>　<span class="muted" style="font-size:12px">約 ${kc} kcal · 蛋白質 ${pr} g</span>
-      <ul class="menu-list">${m.items.map(([n, k, p]) => `<li>${n} <span class="kc">${k} kcal · ${p} g</span></li>`).join("")}</ul>
+      ${list(m.items)}
       <div class="muted" style="font-size:12px;margin-top:4px">${m.tip}</div></div>`;
-  }).join("");
+  }).join("") + `<div><b>${N.title}</b>
+    <div class="muted" style="font-size:12px;margin:2px 0 4px">${N.sets.length} 套輪著吃，每天自動排一套；吃膩了在最上面按「換一套」。</div>
+    ${N.sets.map(s => { const [kc, pr] = sumOf(s);
+      return `<details class="set"><summary>${s.name}　<span class="kc">約 ${kc} kcal · ${pr} g</span></summary>${list(s.items)}</details>`; }).join("")}
+    <div class="muted" style="font-size:12px;margin-top:4px">${N.tip}</div></div>`;
 }
 
 function render() { renderToday(); renderWeeks(); renderTypes(); renderMenus(); }
