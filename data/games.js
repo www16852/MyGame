@@ -81,7 +81,7 @@
    ============================================================ */
 
 window.GAMES_DATA = {
-  lastUpdated: "2026-12-15",
+  lastUpdated: "2026-12-16",
 
   games: [
     {
@@ -99,7 +99,7 @@ window.GAMES_DATA = {
         official: ""
       },
       playerCount: "單人 / 線上合作 / PvP / 大型多人線上 (MMO)",
-      price: { current: "", original: "", discount: "", note: "尚未定價（Coming Soon）", asOf: "2026-12-15" },
+      price: { current: "", original: "", discount: "", note: "尚未定價（Coming Soon）", asOf: "2026-12-16" },
       events: [
         { type: "beta", date: "2026年5月30日 ~ 6月2日", sort: "2026-05-30", note: "首次限時限量技術測試（小規模）已結束，開放首個區域「翠影谷地」，含 19 種可收集生物與 4 名頭目，約 3~5 小時內容；本次僅支援單人模式，多人功能仍在開發中" },
         { type: "announcement", date: "2026年7月6日", sort: "2026-07-06", note: "開啟社群「生物命名活動」，邀請玩家為兩種即將亮相的新生物投票命名（徵集期 7/6~7/19，社群投票期 7/23~7/29）；入選玩家名字將永久記錄於遊戲圖鑑" },
@@ -137,7 +137,7 @@ window.GAMES_DATA = {
         official: ""
       },
       playerCount: "單人（含全球排行榜無盡模式）",
-      price: { current: "", original: "", discount: "", note: "尚未定價；試玩版免費開放中（Coming Soon）", asOf: "2026-12-15" },
+      price: { current: "", original: "", discount: "", note: "尚未定價；試玩版免費開放中（Coming Soon）", asOf: "2026-12-16" },
       events: [
         { type: "demo", date: "2026年7月16日起開放", sort: "2026-07-16", note: "Steam 免費試玩版上架；初上架特別好評 92%，截至 9 月 1 日評論數約 1,965 則、好評率 89%（特別好評）；峰值同時上線約 12,000 人，10 天內吸引逾 30 萬試玩玩家（GameDiscover.co 統計），兩週累積逾 20 萬玩家完成約 200 萬次通關；含 8 種難度、每週更新與社群活動；此前經歷 3,000+ 人封閉 Alpha 測試" },
         { type: "announcement", date: "2026年7月23日", sort: "2026-07-23", note: "試玩版首次平衡更新 Patch 0.5.1.718：針對社群回饋大幅擴充可行策略並加入 QoL 優化；截至上線一週試玩人數突破 20 萬；傳奇探索遺物（Legendary Quest Relics）商店費用由 30 降至 25" },
@@ -165,6 +165,12 @@ window.GAMES_DATA = {
   ],
 
   news: [
+    {
+      date: "2026-12-16",
+      gameId: "windblown",
+      title: "《Windblown》-30%（NT$ 307）折扣明日（12/17）截止；《不朽之樹》Creature B 命名結果仍未公告；《Chained Beasts》v1.1 仍計畫 12 月上線（截至今日仍未正式上線）",
+      body: "《Windblown》Steam 台灣區 -30% 折扣（NT$ 307，原價 NT$ 439）明日（12 月 17 日）截止，欲購入的玩家請把握最後機會；遊戲 1.0 上市日期確定 2027 年 3 月 4 日（The Game Awards 12/11 公布）。《不朽之樹》（Never Wither）「Name Me Round 2」Creature B 命名結果截至今日（12/16）仍未官方公告（@PlayNeverWither）；遊戲 Demo 關閉，正式上市日期仍為 TBA。《Chained Beasts》v1.1（新競技場、新 Boss、新武器、新敵人）計畫 2026 年 12 月推出（Featherweight Games 官方路線圖確認），截至今日（12/16）仍尚未正式上線。《Guildrun》Demo 維持純維護模式（完整版目標 2027 年上半年），無新公告。各遊戲 Steam 台灣區定價：Windblown -30%（NT$ 307，至 12/17）、TROLLHEIM: GNOMES -20%（NT$ 350，至 12/21）、Far Far West -20%（NT$ 286）仍進行中；本次搜尋未查到符合特別好評門檻的全新多人 Roguelike 或生存遊戲可加入新品推薦（《Blind Descent》12/2 EA 上線後目前仍無 Steam 評論）。"
+    },
     {
       date: "2026-12-15",
       gameId: "",
@@ -1260,7 +1266,7 @@ window.GAMES_DATA = {
       added: "2026-11-05",
       rating: "特別好評 90%（626+ 則）",
       reason: "人型犬傭兵小隊空降敵意外星行星：在資源有限的環境中即時建造防禦工事、採集物資，並以 Roguelike 升級系統強化能力抵禦外星蟲群浪潮；最多 4 人線上合作，合作分工操控防禦設施與火力輸出。EA 開局內容包含 5 名可玩 Gravhound 角色、7 個太陽系、25 顆行星、21 種防禦系統與 60 個可解鎖 Mod，以及 1~6 人特殊 Boss 戰「Juggernaut」。2026 年 11 月 2 日搶先體驗上線，首日即加入 Xbox Game Pass（PC/主機）；截至 12 月初評論成長至 626+ 則、特別好評 90%（近 30 天 89%），開發商預計 EA 約 6 個月後推出 1.0 正式版（正式版前預計漲價）；Steam 台灣區 -25% 首發折扣已於 11 月 16 日截止，現售原價 NT$ 349。",
-      price: { current: "NT$ 349", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 261", lowCut: "-25%", lowDate: "2026-11-02" },
+      price: { current: "NT$ 349", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 261", lowCut: "-25%", lowDate: "2026-11-02" },
       links: { steam: "https://store.steampowered.com/app/2440760/GRAVHOUNDS/", official: "" }
     },
     {
@@ -1272,7 +1278,7 @@ window.GAMES_DATA = {
       developer: "Featherweight Games",
       platforms: ["PC", "PS5", "Xbox Series", "Switch"],
       playerCount: "1~4 人線上合作（支援跨平台、分割螢幕與遠端遊玩）",
-      price: { current: "NT$ 377", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 245", lowCut: "-35%", lowDate: "2026-10-15" },
+      price: { current: "NT$ 377", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 245", lowCut: "-35%", lowDate: "2026-10-15" },
       released: "2026年10月15日（1.0 正式版）",
       sort: "2026-10-15",
       added: "2026-10-16",
@@ -1289,7 +1295,7 @@ window.GAMES_DATA = {
       developer: "TEAM HORAY",
       platforms: ["PC", "Mac"],
       playerCount: "單人 / 1~4 人線上合作",
-      price: { current: "NT$ 343", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 160", lowCut: "-40%", lowDate: "2026-07-31" },
+      price: { current: "NT$ 343", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 160", lowCut: "-40%", lowDate: "2026-07-31" },
       released: "2026年7月31日（1.0 正式版）",
       sort: "2026-07-31",
       added: "2026-08-21",
@@ -1306,7 +1312,7 @@ window.GAMES_DATA = {
       developer: "Unknown Worlds",
       platforms: ["PC", "Xbox Series"],
       playerCount: "單人 / 最多 4 人合作",
-      price: { current: "NT$ 699", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 699", lowCut: "", lowDate: "2026-05-11" },
+      price: { current: "NT$ 699", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 699", lowCut: "", lowDate: "2026-05-11" },
       released: "2026年5月14日 搶先體驗",
       sort: "2026-05-14",
       added: "2026-07-15",
@@ -1323,7 +1329,7 @@ window.GAMES_DATA = {
       developer: "Iron Gate（發行：Coffee Stain Publishing）",
       platforms: ["PC", "Xbox Series", "Xbox One", "PS5", "Switch 2"],
       playerCount: "單人 / 最多 10 人合作",
-      price: { current: "NT$ 648", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 159", lowCut: "-50%", lowDate: "2024-12-13" },
+      price: { current: "NT$ 648", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 159", lowCut: "-50%", lowDate: "2024-12-13" },
       released: "2026年9月9日（1.0 正式版）",
       sort: "2026-09-09",
       added: "2026-09-14",
@@ -1340,7 +1346,7 @@ window.GAMES_DATA = {
       developer: "Keen Games",
       platforms: ["PC", "PS5"],
       playerCount: "單人 / 最多 16 人合作",
-      price: { current: "NT$ 779", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 374", lowCut: "-25%", lowDate: "2026-08-31" },
+      price: { current: "NT$ 779", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 374", lowCut: "-25%", lowDate: "2026-08-31" },
       released: "2024年1月24日 搶先體驗；2026年10月15日 1.0 正式版",
       sort: "2026-10-15",
       added: "2026-09-28",
@@ -1362,7 +1368,7 @@ window.GAMES_DATA = {
       added: "2026-11-24",
       rating: "特別好評 87%（318+ 則）",
       reason: "D&D 與布蘭登．山德森《風暴光》宇宙世界觀啟發的開放世界合作生存建造遊戲。最多 8 人組隊在程序生成的魔法大陸上採集資源、建造要塞，並在週期性爆發的「魔法風暴（Stormwave）」中抵禦怪物浪潮、探索廢墟與 Boss 地城；遊戲內建 Modding 工具，玩家可自製地圖、任務與模組，EA 存檔保證可移轉至 1.0。2026 年 11 月 10 日搶先體驗上線，Launch 包含三個生態區、三名 Boss，以及多人合作語音支援；上線一個月已累積 318 則 Steam 評論、特別好評 87%，Steam 台灣區現售 NT$ 348；**2026/11/20 DLSS 修復更新**：修復 DLSS/DLAA 相關問題，並新增可關閉「建造穩定性（Build Stability）」限制的選項；含 33 項改善與 Bug 修復。**2026/11/5 官方路線圖**：2026 年 12 月推出修復補丁；2027 年春季新增「冰原峰脈（Ice Breaker Peaks）」生態區與德魯伊（Druid）職業（含寵物與農業系統）；2027 年夏季新增 NPC 任務系統、更深技能樹等；2027 年秋季目標推出 1.0 正式版（EA 預計約一年）。",
-      price: { current: "NT$ 348", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 295", lowCut: "-15%", lowDate: "2026-11-10" },
+      price: { current: "NT$ 348", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 295", lowCut: "-15%", lowDate: "2026-11-10" },
       links: { steam: "https://store.steampowered.com/app/2826790/Stormforge/", official: "" }
     },
     {
@@ -1379,7 +1385,7 @@ window.GAMES_DATA = {
       added: "2026-12-05",
       rating: "壓倒性好評 96%（23,747+ 則）；近 30 天 99%（4,436 則）",
       reason: "《深岩銀河》式合作採集作戰公式，披上西部奇幻外衣：1~4 名機器牛仔傭兵接受賞金任務、深入鬼魂礦場與荒野，六連發手槍與火球法術交互切換，組合元素法術打出連鎖效果。由 8 人工作室 Evil Raptor 開發，2026 年 4 月 28 日搶先體驗上線後首週即累積逾 19,500 則好評（96%），截至 2026 年 12 月共 23,747 則英語評論、壓倒性好評 96%（近 30 天高達 99%），銷量突破 50 萬份，是 2026 年合作 Roguelite 類中口碑最突出的新作之一。EA 計畫約 12 個月，1.0 正式版前將漲價；現以 -20% 特賣中（NT$ 286，原價 NT$ 358，為台灣區史低）。",
-      price: { current: "NT$ 286", original: "NT$ 358", discount: "-20%", note: "", asOf: "2026-12-15", low: "NT$ 286", lowCut: "-20%", lowDate: "2026-08-27" },
+      price: { current: "NT$ 286", original: "NT$ 358", discount: "-20%", note: "", asOf: "2026-12-16", low: "NT$ 286", lowCut: "-20%", lowDate: "2026-08-27" },
       links: { steam: "https://store.steampowered.com/app/3124540/Far_Far_West/", official: "" }
     },
     {
@@ -1396,7 +1402,7 @@ window.GAMES_DATA = {
       added: "2026-12-13",
       rating: "特別好評 92%（518 則）；近 30 天 97%（68 則）",
       reason: "Resummon Studios 的回合制戰術 Roguelite RPG——帶領一支英雄小隊在被諸神戰爭撕裂的王國中穿越難關，以同步回合制（所有玩家同時下令）打造英雄間的技能與道具協同效果，每次死亡開啟新輪迴。最多 4 人線上合作，合作模式獲玩家盛讚「讓戰術更加緊張刺激」；支援免費 Demo 試玩。自 2026 年 9 月 10 日正式上市以來，Steam 整體好評率 92%（518 則），近 30 天 97%（68 則），評價穩定成長；現售 NT$ 320（首發 -20% 折扣已截止，史低 NT$ 256，-20%，2026-09-10）。",
-      price: { current: "NT$ 320", original: "", discount: "", note: "", asOf: "2026-12-15", low: "NT$ 256", lowCut: "-20%", lowDate: "2026-09-10" },
+      price: { current: "NT$ 320", original: "", discount: "", note: "", asOf: "2026-12-16", low: "NT$ 256", lowCut: "-20%", lowDate: "2026-09-10" },
       links: { steam: "https://store.steampowered.com/app/3560360/Forsworn/", official: "" }
     },
     {
@@ -1413,7 +1419,7 @@ window.GAMES_DATA = {
       added: "2026-12-10",
       rating: "特別好評 88%（211 則，EA 上線 3 天）",
       reason: "Nordic 民俗風格的 PvE 合作生存製作：玩家扮演在黑暗森林中尋找失蹤親族的矮人地精（Gnomes），採集資源、在樹梢建造家園，並與北歐神話中的 Väsen 生物互動（部分友善、部分危險）。最多 8 人線上合作，亦支援單人；由 Fireshine Games 發行（同為《Chained Beasts》發行商之一）。2026 年 12 月 7 日搶先體驗上線（僅 3 天），88% 特別好評（211 則），現 -20% 首發折扣（NT$ 350，原價 NT$ 438），截止至 12 月 21 日；整體定位與《Valheim》《Stormforge》互補，以輕柔 Nordic 氛圍取勝，EA 期間持續更新。",
-      price: { current: "NT$ 350", original: "NT$ 438", discount: "-20%", note: "", asOf: "2026-12-15", low: "NT$ 350", lowCut: "-20%", lowDate: "2026-12-07" },
+      price: { current: "NT$ 350", original: "NT$ 438", discount: "-20%", note: "", asOf: "2026-12-16", low: "NT$ 350", lowCut: "-20%", lowDate: "2026-12-07" },
       links: { steam: "https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/", official: "" }
     },
     {
@@ -1430,7 +1436,7 @@ window.GAMES_DATA = {
       added: "2026-12-14",
       rating: "特別好評 92%（5,000+ 則）",
       reason: "《Dead Cells》原班人馬 Motion Twin 的合作 Roguelite 新作。最多 3 人線上合作，在急速變化的 Vortex 中拚搏，以高速近戰格鬥、武器切換和多角色協同升級 Build。搶先體驗期間持續 10 次大型更新，整體好評率穩定在特別好評 92%（5,000+ 則）。**2026 年 12 月 11 日 The Game Awards 正式公布 1.0 上市日期：2027 年 3 月 4 日**，同步揭露最終 Boss 與最終生態區預告影片；EA 存檔將完整沿用至 1.0；Steam 台灣區目前 -30% 特賣（NT$ 307，原價 NT$ 439，至 12/17）。",
-      price: { current: "NT$ 307", original: "NT$ 439", discount: "-30%", note: "", asOf: "2026-12-15", low: "", lowCut: "", lowDate: "" },
+      price: { current: "NT$ 307", original: "NT$ 439", discount: "-30%", note: "", asOf: "2026-12-16", low: "", lowCut: "", lowDate: "" },
       links: { steam: "https://store.steampowered.com/app/1911610/Windblown/", official: "https://windblown.game/" }
     }
   ]
