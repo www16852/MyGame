@@ -1,4246 +1,4099 @@
-// 自動產生（update.py），請勿手改。更新時間：2026-10-16 12:20
-window.UPDATED = "2026-10-16 12:20";
+// 自動產生（update.py），請勿手改。更新時間：2027-01-01 12:20
+window.UPDATED = "2027-01-01 12:20";
 window.DODGERS_GAMES = [
  {
-  "id": 832063,
-  "utc": "2026-02-21T20:10:00Z",
+  "id": 868340,
+  "utc": "2027-02-19T20:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Chicago White Sox",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868329,
+  "utc": "2027-02-20T20:05:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Kansas City Royals",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868336,
+  "utc": "2027-02-21T20:10:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Peoria Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Seattle Mariners",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868325,
+  "utc": "2027-02-22T10:33:00Z",
+  "tbd": true,
+  "type": "S",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Tempe Diablo Stadium",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 15,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Angels",
-   "score": 2,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831803,
-  "utc": "2026-02-22T20:10:00Z",
+  "id": 868302,
+  "utc": "2027-02-23T20:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Peoria Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "San Diego Padres",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 831745,
-  "utc": "2026-02-23T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Camelback Ranch",
   "away": {
-   "name": "Seattle Mariners",
-   "score": 0,
-   "win": false
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831876,
-  "utc": "2026-02-24T20:05:00Z",
+  "id": 868311,
+  "utc": "2027-02-24T20:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "Camelback Ranch",
+  "venue": "Goodyear Ballpark",
   "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
    "name": "Cleveland Guardians",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 11,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831815,
-  "utc": "2026-02-25T20:10:00Z",
+  "id": 868287,
+  "utc": "2027-02-25T20:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Salt River Fields at Talking Stick",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 10,
-   "win": true
-  },
-  "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 7,
-   "win": false
-  }
- },
- {
-  "id": 831911,
-  "utc": "2026-02-26T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Camelback Ranch",
   "away": {
-   "name": "Chicago White Sox",
-   "score": 6,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 831805,
-  "utc": "2026-02-27T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Scottsdale Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
-  },
-  "home": {
    "name": "San Francisco Giants",
-   "score": 12,
-   "win": true
-  }
- },
- {
-  "id": 831925,
-  "utc": "2026-02-28T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Chicago Cubs",
-   "score": 6,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831798,
-  "utc": "2026-02-28T20:05:00Z",
+  "id": 868286,
+  "utc": "2027-02-26T20:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Surprise Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": false
-  },
-  "home": {
-   "name": "Texas Rangers",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 831827,
-  "utc": "2026-03-01T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Los Angeles Angels",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 831808,
-  "utc": "2026-03-02T20:10:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Salt River Fields at Talking Stick",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
-  },
-  "home": {
-   "name": "Colorado Rockies",
-   "score": 5,
-   "win": false
-  }
- },
- {
-  "id": 831811,
-  "utc": "2026-03-03T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Goodyear Ballpark",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "Cleveland Guardians",
-   "score": 4,
-   "win": false
-  }
- },
- {
-  "id": 831810,
-  "utc": "2026-03-05T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Goodyear Ballpark",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 13,
-   "win": false
-  },
-  "home": {
-   "name": "Cincinnati Reds",
-   "score": 14,
-   "win": true
-  }
- },
- {
-  "id": 831842,
-  "utc": "2026-03-07T01:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Kansas City Royals",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 831863,
-  "utc": "2026-03-08T01:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Colorado Rockies",
-   "score": 6,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
-  }
- },
- {
-  "id": 831812,
-  "utc": "2026-03-08T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Hohokam Stadium",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": false
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Athletics",
-   "score": 11,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831802,
-  "utc": "2026-03-09T20:10:00Z",
+  "id": 868280,
+  "utc": "2027-02-27T20:10:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "American Family Fields of Phoenix",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Milwaukee Brewers",
-   "score": 3,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831956,
-  "utc": "2026-03-10T20:05:00Z",
-  "tbd": false,
+  "id": 868264,
+  "utc": "2027-02-28T10:33:00Z",
+  "tbd": true,
   "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "Camelback Ranch",
+  "venue": "Salt River Fields at Talking Stick",
   "away": {
-   "name": "Arizona Diamondbacks",
-   "score": 1,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831894,
-  "utc": "2026-03-13T01:05:00Z",
+  "id": 868271,
+  "utc": "2027-03-01T20:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Cincinnati Reds",
-   "score": 5,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 9,
-   "win": true
-  }
- },
- {
-  "id": 831801,
-  "utc": "2026-03-14T01:10:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Peoria Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 10,
-   "win": true
-  },
-  "home": {
-   "name": "Seattle Mariners",
-   "score": 7,
-   "win": false
-  }
- },
- {
-  "id": 831809,
-  "utc": "2026-03-14T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Chicago White Sox",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 831814,
-  "utc": "2026-03-15T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Sloan Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 14,
-   "win": true
-  },
-  "home": {
-   "name": "Chicago Cubs",
-   "score": 8,
-   "win": false
-  }
- },
- {
-  "id": 831727,
-  "utc": "2026-03-15T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Texas Rangers",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 831785,
-  "utc": "2026-03-16T20:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Milwaukee Brewers",
-   "score": 24,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 9,
-   "win": false
-  }
- },
- {
-  "id": 831806,
-  "utc": "2026-03-18T01:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Surprise Stadium",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 10,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Kansas City Royals",
-   "score": 4,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831761,
-  "utc": "2026-03-18T20:05:00Z",
+  "id": 868269,
+  "utc": "2027-03-01T20:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Completed Early",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Camelback Ranch",
   "away": {
-   "name": "San Francisco Giants",
-   "score": 1,
-   "win": false
+   "name": "Seattle Mariners",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 831766,
-  "utc": "2026-03-21T01:05:00Z",
+  "id": 868256,
+  "utc": "2027-03-04T01:05:00Z",
   "tbd": false,
   "type": "S",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Camelback Ranch",
   "away": {
-   "name": "San Diego Padres",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 831937,
-  "utc": "2026-03-21T18:05:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Camelback Ranch",
-  "away": {
-   "name": "Athletics",
-   "score": 5,
-   "win": null
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": null
-  }
- },
- {
-  "id": 831804,
-  "utc": "2026-03-23T01:07:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Angel Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 13,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Angels",
-   "score": 5,
-   "win": false
-  }
- },
- {
-  "id": 831821,
-  "utc": "2026-03-24T01:10:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Los Angeles Angels",
-   "score": 7,
-   "win": null
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": null
-  }
- },
- {
-  "id": 831820,
-  "utc": "2026-03-25T00:10:00Z",
-  "tbd": false,
-  "type": "S",
-  "state": "Final",
-  "series": "Spring Training",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Los Angeles Angels",
-   "score": 3,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 0,
-   "win": false
-  }
- },
- {
-  "id": 823974,
-  "utc": "2026-03-27T00:30:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Arizona Diamondbacks",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
-  }
- },
- {
-  "id": 823971,
-  "utc": "2026-03-28T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Arizona Diamondbacks",
-   "score": 4,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 823973,
-  "utc": "2026-03-29T01:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Arizona Diamondbacks",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823972,
-  "utc": "2026-03-31T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Cleveland Guardians",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823969,
-  "utc": "2026-04-01T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Cleveland Guardians",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823970,
-  "utc": "2026-04-02T00:20:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Cleveland Guardians",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 822758,
-  "utc": "2026-04-03T17:05:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Nationals Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 13,
-   "win": true
-  },
-  "home": {
-   "name": "Washington Nationals",
-   "score": 6,
-   "win": false
-  }
- },
- {
-  "id": 822757,
-  "utc": "2026-04-04T20:05:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Nationals Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 10,
-   "win": true
-  },
-  "home": {
-   "name": "Washington Nationals",
-   "score": 5,
-   "win": false
-  }
- },
- {
-  "id": 822756,
-  "utc": "2026-04-05T17:35:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Nationals Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
-  },
-  "home": {
-   "name": "Washington Nationals",
-   "score": 6,
-   "win": false
-  }
- },
- {
-  "id": 822832,
-  "utc": "2026-04-06T23:07:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Rogers Centre",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 14,
-   "win": true
-  },
-  "home": {
-   "name": "Toronto Blue Jays",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 822831,
-  "utc": "2026-04-07T23:07:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Rogers Centre",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Toronto Blue Jays",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 822833,
-  "utc": "2026-04-08T19:07:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Rogers Centre",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Toronto Blue Jays",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823968,
-  "utc": "2026-04-11T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
    "name": "Texas Rangers",
-   "score": 7,
-   "win": false
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823967,
-  "utc": "2026-04-12T01:10:00Z",
+  "id": 868239,
+  "utc": "2027-03-04T20:10:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Texas Rangers",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 823966,
-  "utc": "2026-04-12T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Texas Rangers",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823964,
-  "utc": "2026-04-14T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "New York Mets",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823965,
-  "utc": "2026-04-15T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "New York Mets",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": true
-  }
- },
- {
-  "id": 823963,
-  "utc": "2026-04-16T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "New York Mets",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
-  }
- },
- {
-  "id": 824373,
-  "utc": "2026-04-18T00:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Coors Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
-  },
-  "home": {
-   "name": "Colorado Rockies",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 824372,
-  "utc": "2026-04-19T00:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Coors Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Colorado Rockies",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 824371,
-  "utc": "2026-04-19T19:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Coors Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": false
-  },
-  "home": {
-   "name": "Colorado Rockies",
-   "score": 9,
-   "win": true
-  }
- },
- {
-  "id": 824370,
-  "utc": "2026-04-21T00:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 4,
-  "ifNec": false,
-  "venue": "Coors Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 12,
-   "win": true
-  },
-  "home": {
-   "name": "Colorado Rockies",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823236,
-  "utc": "2026-04-22T01:45:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Oracle Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "San Francisco Giants",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823231,
-  "utc": "2026-04-23T01:45:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Oracle Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "San Francisco Giants",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823233,
-  "utc": "2026-04-23T19:45:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Oracle Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
-  },
-  "home": {
-   "name": "San Francisco Giants",
-   "score": 0,
-   "win": false
-  }
- },
- {
-  "id": 823962,
-  "utc": "2026-04-25T02:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Chicago Cubs",
-   "score": 6,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
-  }
- },
- {
-  "id": 823960,
-  "utc": "2026-04-25T23:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Chicago Cubs",
-   "score": 4,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 12,
-   "win": true
-  }
- },
- {
-  "id": 823959,
-  "utc": "2026-04-26T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Chicago Cubs",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 823961,
-  "utc": "2026-04-28T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Miami Marlins",
-   "score": 4,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 823956,
-  "utc": "2026-04-29T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Miami Marlins",
-   "score": 2,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823958,
-  "utc": "2026-04-29T19:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Miami Marlins",
-   "score": 3,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823066,
-  "utc": "2026-05-02T00:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Busch Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "St. Louis Cardinals",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 823067,
-  "utc": "2026-05-02T23:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Busch Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "St. Louis Cardinals",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823065,
-  "utc": "2026-05-03T18:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Busch Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "St. Louis Cardinals",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 824201,
-  "utc": "2026-05-05T00:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Daikin Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
-  },
-  "home": {
-   "name": "Houston Astros",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 824200,
-  "utc": "2026-05-06T00:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Daikin Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Houston Astros",
-   "score": 2,
-   "win": true
-  }
- },
- {
-  "id": 824198,
-  "utc": "2026-05-06T18:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Daikin Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 12,
-   "win": true
-  },
-  "home": {
-   "name": "Houston Astros",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823957,
-  "utc": "2026-05-09T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Atlanta Braves",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823955,
-  "utc": "2026-05-10T01:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Atlanta Braves",
-   "score": 7,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823954,
-  "utc": "2026-05-10T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Atlanta Braves",
-   "score": 7,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823953,
-  "utc": "2026-05-12T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Francisco Giants",
-   "score": 9,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823951,
-  "utc": "2026-05-13T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Francisco Giants",
-   "score": 6,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823952,
-  "utc": "2026-05-14T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Francisco Giants",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823950,
-  "utc": "2026-05-15T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 4,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Francisco Giants",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 824037,
-  "utc": "2026-05-16T01:38:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Angel Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Angels",
-   "score": 0,
-   "win": false
-  }
- },
- {
-  "id": 824038,
-  "utc": "2026-05-17T01:38:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Angel Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 15,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Angels",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 824034,
-  "utc": "2026-05-17T20:07:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Angel Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 10,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Angels",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823301,
-  "utc": "2026-05-19T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Petco Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "San Diego Padres",
-   "score": 1,
-   "win": true
-  }
- },
- {
-  "id": 823302,
-  "utc": "2026-05-20T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Petco Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "San Diego Padres",
-   "score": 4,
-   "win": false
-  }
- },
- {
-  "id": 823299,
-  "utc": "2026-05-21T00:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Petco Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "San Diego Padres",
-   "score": 0,
-   "win": false
-  }
- },
- {
-  "id": 823788,
-  "utc": "2026-05-22T23:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "American Family Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Milwaukee Brewers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 823787,
-  "utc": "2026-05-23T23:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "American Family Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 11,
-   "win": true
-  },
-  "home": {
-   "name": "Milwaukee Brewers",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823786,
-  "utc": "2026-05-24T18:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "American Family Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "Milwaukee Brewers",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823948,
-  "utc": "2026-05-26T01:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Colorado Rockies",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 823949,
-  "utc": "2026-05-27T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Colorado Rockies",
-   "score": 6,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 15,
-   "win": true
-  }
- },
- {
-  "id": 823947,
-  "utc": "2026-05-28T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Colorado Rockies",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823946,
-  "utc": "2026-05-30T02:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Philadelphia Phillies",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823945,
-  "utc": "2026-05-31T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Philadelphia Phillies",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823944,
-  "utc": "2026-05-31T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Philadelphia Phillies",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 9,
-   "win": true
-  }
- },
- {
-  "id": 825078,
-  "utc": "2026-06-02T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Chase Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 825079,
-  "utc": "2026-06-03T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Chase Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  },
-  "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 5,
-   "win": false
-  }
- },
- {
-  "id": 825077,
-  "utc": "2026-06-04T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Chase Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
-  },
-  "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 0,
-   "win": false
-  }
- },
- {
-  "id": 825076,
-  "utc": "2026-06-05T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 4,
-  "ifNec": false,
-  "venue": "Chase Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823943,
-  "utc": "2026-06-06T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Los Angeles Angels",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": true
-  }
- },
- {
-  "id": 823942,
-  "utc": "2026-06-07T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Los Angeles Angels",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 9,
-   "win": true
-  }
- },
- {
-  "id": 823941,
-  "utc": "2026-06-07T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Los Angeles Angels",
-   "score": 13,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": false
-  }
- },
- {
-  "id": 823374,
-  "utc": "2026-06-09T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "PNC Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 12,
-   "win": true
-  },
-  "home": {
-   "name": "Pittsburgh Pirates",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823372,
-  "utc": "2026-06-10T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "PNC Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": false
-  },
-  "home": {
-   "name": "Pittsburgh Pirates",
-   "score": 9,
-   "win": true
-  }
- },
- {
-  "id": 823371,
-  "utc": "2026-06-11T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "PNC Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
-  },
-  "home": {
-   "name": "Pittsburgh Pirates",
-   "score": 6,
-   "win": false
-  }
- },
- {
-  "id": 824588,
-  "utc": "2026-06-12T23:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Rate Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Chicago White Sox",
-   "score": 8,
-   "win": true
-  }
- },
- {
-  "id": 824587,
-  "utc": "2026-06-13T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Rate Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
-  },
-  "home": {
-   "name": "Chicago White Sox",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 824586,
-  "utc": "2026-06-14T18:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Rate Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
-  },
-  "home": {
-   "name": "Chicago White Sox",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 823938,
-  "utc": "2026-06-16T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Tampa Bay Rays",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823939,
-  "utc": "2026-06-17T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Tampa Bay Rays",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": true
-  }
- },
- {
-  "id": 823940,
-  "utc": "2026-06-17T19:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Tampa Bay Rays",
-   "score": 4,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 823936,
-  "utc": "2026-06-20T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Baltimore Orioles",
-   "score": 5,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 823937,
-  "utc": "2026-06-21T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Baltimore Orioles",
-   "score": 3,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823934,
-  "utc": "2026-06-21T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Baltimore Orioles",
-   "score": 12,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823692,
-  "utc": "2026-06-22T23:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Target Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": true
-  },
-  "home": {
-   "name": "Minnesota Twins",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823690,
-  "utc": "2026-06-23T23:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Target Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 12,
-   "win": true
-  },
-  "home": {
-   "name": "Minnesota Twins",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823691,
-  "utc": "2026-06-24T23:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Target Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Minnesota Twins",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823285,
-  "utc": "2026-06-27T01:45:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Petco Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "San Diego Padres",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 823283,
-  "utc": "2026-06-28T00:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Petco Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 15,
-   "win": true
-  },
-  "home": {
-   "name": "San Diego Padres",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823281,
-  "utc": "2026-06-28T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Petco Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "San Diego Padres",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 824986,
-  "utc": "2026-06-30T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Sutter Health Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 9,
-   "win": true
-  },
-  "home": {
-   "name": "Athletics",
-   "score": 4,
-   "win": false
-  }
- },
- {
-  "id": 824984,
-  "utc": "2026-07-01T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Sutter Health Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 9,
-   "win": true
-  },
-  "home": {
-   "name": "Athletics",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 824985,
-  "utc": "2026-07-02T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Sutter Health Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Athletics",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 823935,
-  "utc": "2026-07-03T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Diego Padres",
-   "score": 7,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 12,
-   "win": true
-  }
- },
- {
-  "id": 823933,
-  "utc": "2026-07-04T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Diego Padres",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823932,
-  "utc": "2026-07-05T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Diego Padres",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823931,
-  "utc": "2026-07-05T23:20:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 4,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "San Diego Padres",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823930,
-  "utc": "2026-07-07T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Colorado Rockies",
-   "score": 7,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
-  }
- },
- {
-  "id": 823929,
-  "utc": "2026-07-08T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Colorado Rockies",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823928,
-  "utc": "2026-07-09T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Colorado Rockies",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823927,
-  "utc": "2026-07-11T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Arizona Diamondbacks",
-   "score": 9,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823926,
-  "utc": "2026-07-12T01:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Arizona Diamondbacks",
-   "score": 9,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823925,
-  "utc": "2026-07-12T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Arizona Diamondbacks",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823524,
-  "utc": "2026-07-17T23:05:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Yankee Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": true
-  },
-  "home": {
-   "name": "New York Yankees",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823523,
-  "utc": "2026-07-19T00:08:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Postponed",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Yankee Stadium",
+  "venue": "Salt River Fields at Talking Stick",
   "away": {
    "name": "Los Angeles Dodgers",
    "score": null,
    "win": null
   },
   "home": {
-   "name": "New York Yankees",
+   "name": "Arizona Diamondbacks",
    "score": null,
    "win": null
   }
  },
  {
-  "id": 823523,
-  "utc": "2026-07-19T16:35:00Z",
+  "id": 868238,
+  "utc": "2027-03-05T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Yankee Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
-  },
-  "home": {
-   "name": "New York Yankees",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823521,
-  "utc": "2026-07-19T23:20:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Yankee Stadium",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "New York Yankees",
-   "score": 2,
-   "win": true
-  }
- },
- {
-  "id": 823436,
-  "utc": "2026-07-20T23:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "Citizens Bank Park",
+  "venue": "Camelback Ranch",
   "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": false
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Philadelphia Phillies",
-   "score": 10,
-   "win": true
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823437,
-  "utc": "2026-07-21T22:40:00Z",
+  "id": 868230,
+  "utc": "2027-03-06T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Citizens Bank Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": true
-  },
-  "home": {
-   "name": "Philadelphia Phillies",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823438,
-  "utc": "2026-07-22T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Citizens Bank Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 9,
-   "win": true
-  },
-  "home": {
-   "name": "Philadelphia Phillies",
-   "score": 5,
-   "win": false
-  }
- },
- {
-  "id": 823601,
-  "utc": "2026-07-24T23:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "Citi Field",
+  "venue": "Camelback Ranch",
   "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
+   "name": "Milwaukee Brewers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "New York Mets",
-   "score": 2,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823600,
-  "utc": "2026-07-25T23:15:00Z",
+  "id": 868233,
+  "utc": "2027-03-07T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Citi Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "New York Mets",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823599,
-  "utc": "2026-07-26T17:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Citi Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "New York Mets",
-   "score": 8,
-   "win": true
-  }
- },
- {
-  "id": 823923,
-  "utc": "2026-07-29T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Camelback Ranch",
   "away": {
-   "name": "Seattle Mariners",
-   "score": 7,
-   "win": true
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823924,
-  "utc": "2026-07-30T02:10:00Z",
+  "id": 868216,
+  "utc": "2027-03-08T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Seattle Mariners",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823921,
-  "utc": "2026-07-31T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Seattle Mariners",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 823922,
-  "utc": "2026-08-01T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Camelback Ranch",
   "away": {
-   "name": "Boston Red Sox",
-   "score": 9,
-   "win": true
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
+   "name": "Chicago White Sox",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823920,
-  "utc": "2026-08-02T01:10:00Z",
+  "id": 868210,
+  "utc": "2027-03-09T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Boston Red Sox",
-   "score": 3,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823919,
-  "utc": "2026-08-02T23:20:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Boston Red Sox",
-   "score": 8,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
-  }
- },
- {
-  "id": 824647,
-  "utc": "2026-08-04T00:05:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "Wrigley Field",
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868198,
+  "utc": "2027-03-12T01:05:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868185,
+  "utc": "2027-03-13T01:05:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Surprise Stadium",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": false
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Texas Rangers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868176,
+  "utc": "2027-03-13T20:05:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Chicago White Sox",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868175,
+  "utc": "2027-03-14T20:05:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868167,
+  "utc": "2027-03-15T20:05:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Sloan Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Chicago Cubs",
-   "score": 10,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 824645,
-  "utc": "2026-08-05T00:05:00Z",
+  "id": 868165,
+  "utc": "2027-03-16T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Wrigley Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Chicago Cubs",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 824646,
-  "utc": "2026-08-05T18:20:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Wrigley Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": false
-  },
-  "home": {
-   "name": "Chicago Cubs",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 825051,
-  "utc": "2026-08-08T01:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "Chase Field",
+  "venue": "Camelback Ranch",
   "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
+   "name": "Cleveland Guardians",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 4,
-   "win": true
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 825049,
-  "utc": "2026-08-09T00:10:00Z",
+  "id": 868153,
+  "utc": "2027-03-17T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Chase Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": true
-  },
-  "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 825050,
-  "utc": "2026-08-09T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Chase Field",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Arizona Diamondbacks",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823918,
-  "utc": "2026-08-11T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Scottsdale Stadium",
   "away": {
-   "name": "Kansas City Royals",
-   "score": 5,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823917,
-  "utc": "2026-08-12T02:10:00Z",
+  "id": 868148,
+  "utc": "2027-03-18T20:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Goodyear Ballpark",
   "away": {
-   "name": "Kansas City Royals",
-   "score": 4,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823916,
-  "utc": "2026-08-13T02:10:00Z",
+  "id": 868136,
+  "utc": "2027-03-19T01:10:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Peoria Stadium",
   "away": {
-   "name": "Kansas City Royals",
-   "score": 2,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823915,
-  "utc": "2026-08-14T02:10:00Z",
+  "id": 868137,
+  "utc": "2027-03-20T01:05:00Z",
   "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Athletics",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868124,
+  "utc": "2027-03-20T19:05:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Camelback Ranch",
+  "away": {
+   "name": "Seattle Mariners",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868122,
+  "utc": "2027-03-21T10:33:00Z",
+  "tbd": true,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Milwaukee Brewers",
-   "score": 5,
-   "win": true
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823913,
-  "utc": "2026-08-15T02:10:00Z",
+  "id": 868118,
+  "utc": "2027-03-23T01:38:00Z",
   "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Angel Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 868119,
+  "utc": "2027-03-24T01:38:00Z",
+  "tbd": false,
+  "type": "S",
+  "state": "Scheduled",
+  "series": "Spring Training",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Angel Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853388,
+  "utc": "2027-03-25T10:33:00Z",
+  "tbd": true,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Atlanta Braves",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853387,
+  "utc": "2027-03-26T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 2,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Milwaukee Brewers",
-   "score": 1,
-   "win": false
+   "name": "Atlanta Braves",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823914,
-  "utc": "2026-08-15T23:15:00Z",
-  "tbd": false,
+  "id": 853389,
+  "utc": "2027-03-27T23:15:00Z",
+  "tbd": true,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 3,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Milwaukee Brewers",
-   "score": 4,
-   "win": true
+   "name": "Atlanta Braves",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823912,
-  "utc": "2026-08-16T20:10:00Z",
-  "tbd": false,
+  "id": 853390,
+  "utc": "2027-03-29T10:33:00Z",
+  "tbd": true,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
-  "seriesGame": 4,
+  "seriesGame": 1,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Milwaukee Brewers",
-   "score": 6,
-   "win": true
+   "name": "Minnesota Twins",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 824320,
-  "utc": "2026-08-18T00:40:00Z",
+  "id": 853394,
+  "utc": "2027-03-30T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Minnesota Twins",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853395,
+  "utc": "2027-03-31T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Minnesota Twins",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853801,
+  "utc": "2027-04-01T20:10:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "Coors Field",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 11,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Colorado Rockies",
-   "score": 5,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 824319,
-  "utc": "2026-08-19T00:40:00Z",
+  "id": 853799,
+  "utc": "2027-04-03T00:40:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 2,
   "ifNec": false,
   "venue": "Coors Field",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Colorado Rockies",
-   "score": 6,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 824318,
-  "utc": "2026-08-20T00:40:00Z",
+  "id": 853798,
+  "utc": "2027-04-04T00:10:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 3,
   "ifNec": false,
   "venue": "Coors Field",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Colorado Rockies",
-   "score": 4,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823911,
-  "utc": "2026-08-22T02:10:00Z",
+  "id": 853800,
+  "utc": "2027-04-04T19:10:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Pittsburgh Pirates",
-   "score": 4,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 823910,
-  "utc": "2026-08-22T23:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Pittsburgh Pirates",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823909,
-  "utc": "2026-08-23T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Pittsburgh Pirates",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 824881,
-  "utc": "2026-08-25T23:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Truist Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Atlanta Braves",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 824878,
-  "utc": "2026-08-26T23:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Truist Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": false
-  },
-  "home": {
-   "name": "Atlanta Braves",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 824879,
-  "utc": "2026-08-27T23:15:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Truist Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Atlanta Braves",
-   "score": 1,
-   "win": true
-  }
- },
- {
-  "id": 824231,
-  "utc": "2026-08-28T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Comerica Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": true
-  },
-  "home": {
-   "name": "Detroit Tigers",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 824230,
-  "utc": "2026-08-29T17:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Comerica Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Detroit Tigers",
-   "score": 2,
-   "win": true
-  }
- },
- {
-  "id": 824232,
-  "utc": "2026-08-30T17:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Comerica Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  },
-  "home": {
-   "name": "Detroit Tigers",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 823908,
-  "utc": "2026-09-02T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "St. Louis Cardinals",
-   "score": 13,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": false
-  }
- },
- {
-  "id": 823906,
-  "utc": "2026-09-03T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "St. Louis Cardinals",
-   "score": 8,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": false
-  }
- },
- {
-  "id": 823907,
-  "utc": "2026-09-04T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "St. Louis Cardinals",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823905,
-  "utc": "2026-09-05T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Washington Nationals",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  }
- },
- {
-  "id": 823904,
-  "utc": "2026-09-06T01:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Washington Nationals",
-   "score": 5,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 823903,
-  "utc": "2026-09-07T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Washington Nationals",
-   "score": 5,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
-  }
- },
- {
-  "id": 823902,
-  "utc": "2026-09-08T01:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Cincinnati Reds",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 823901,
-  "utc": "2026-09-09T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Cincinnati Reds",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
-  }
- },
- {
-  "id": 823900,
-  "utc": "2026-09-10T02:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
-  "away": {
-   "name": "Cincinnati Reds",
-   "score": 1,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 14,
-   "win": true
-  }
- },
- {
-  "id": 823817,
-  "utc": "2026-09-11T23:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "loanDepot park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 6,
-   "win": true
-  },
-  "home": {
-   "name": "Miami Marlins",
-   "score": 2,
-   "win": false
-  }
- },
- {
-  "id": 823819,
-  "utc": "2026-09-12T20:10:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "loanDepot park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": false
-  },
-  "home": {
-   "name": "Miami Marlins",
-   "score": 4,
-   "win": true
-  }
- },
- {
-  "id": 823815,
-  "utc": "2026-09-13T17:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "loanDepot park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
-  },
-  "home": {
-   "name": "Miami Marlins",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 824465,
-  "utc": "2026-09-14T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Great American Ball Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Cincinnati Reds",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 824466,
-  "utc": "2026-09-15T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Great American Ball Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Cincinnati Reds",
-   "score": 0,
-   "win": false
-  }
- },
- {
-  "id": 824467,
-  "utc": "2026-09-16T22:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Great American Ball Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
-  },
-  "home": {
-   "name": "Cincinnati Reds",
-   "score": 6,
-   "win": true
-  }
- },
- {
-  "id": 824464,
-  "utc": "2026-09-17T16:40:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 4,
   "ifNec": false,
-  "venue": "Great American Ball Park",
+  "venue": "Coors Field",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Cincinnati Reds",
-   "score": 2,
-   "win": false
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823898,
-  "utc": "2026-09-19T02:15:00Z",
+  "id": 854520,
+  "utc": "2027-04-06T01:40:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Chase Field",
   "away": {
-   "name": "San Francisco Giants",
-   "score": 2,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 8,
-   "win": true
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823899,
-  "utc": "2026-09-20T01:10:00Z",
+  "id": 854522,
+  "utc": "2027-04-07T01:40:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 2,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Chase Field",
   "away": {
-   "name": "San Francisco Giants",
-   "score": 4,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 10,
-   "win": true
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823896,
-  "utc": "2026-09-20T20:10:00Z",
+  "id": 854528,
+  "utc": "2027-04-07T19:40:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 3,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Chase Field",
   "away": {
-   "name": "San Francisco Giants",
-   "score": 1,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823897,
-  "utc": "2026-09-23T02:10:00Z",
+  "id": 852733,
+  "utc": "2027-04-10T01:40:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 1,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Petco Park",
   "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
    "name": "San Diego Padres",
-   "score": 0,
-   "win": false
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 7,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823894,
-  "utc": "2026-09-24T02:10:00Z",
+  "id": 852735,
+  "utc": "2027-04-11T00:40:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 2,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Petco Park",
   "away": {
-   "name": "San Diego Padres",
-   "score": 5,
-   "win": true
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823895,
-  "utc": "2026-09-25T02:10:00Z",
+  "id": 852729,
+  "utc": "2027-04-11T20:10:00Z",
   "tbd": false,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
   "seriesGame": 3,
   "ifNec": false,
-  "venue": "UNIQLO Field at Dodger Stadium",
+  "venue": "Petco Park",
   "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
    "name": "San Diego Padres",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 823167,
-  "utc": "2026-09-26T02:15:00Z",
-  "tbd": false,
+  "id": 853391,
+  "utc": "2027-04-13T10:33:00Z",
+  "tbd": true,
   "type": "R",
-  "state": "Final",
+  "state": "Scheduled",
   "series": "Regular Season",
-  "seriesGame": 1,
-  "ifNec": false,
-  "venue": "Oracle Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": true
-  },
-  "home": {
-   "name": "San Francisco Giants",
-   "score": 0,
-   "win": false
-  }
- },
- {
-  "id": 823165,
-  "utc": "2026-09-26T20:05:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 2,
-  "ifNec": false,
-  "venue": "Oracle Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
-  },
-  "home": {
-   "name": "San Francisco Giants",
-   "score": 3,
-   "win": false
-  }
- },
- {
-  "id": 823164,
-  "utc": "2026-09-27T19:05:00Z",
-  "tbd": false,
-  "type": "R",
-  "state": "Final",
-  "series": "Regular Season",
-  "seriesGame": 3,
-  "ifNec": false,
-  "venue": "Oracle Park",
-  "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
-  },
-  "home": {
-   "name": "San Francisco Giants",
-   "score": 1,
-   "win": false
-  }
- },
- {
-  "id": 849828,
-  "utc": "2026-10-03T20:00:00Z",
-  "tbd": false,
-  "type": "D",
-  "state": "Final",
-  "series": "NL Division Series",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Atlanta Braves",
-   "score": 3,
-   "win": false
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 5,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 849823,
-  "utc": "2026-10-05T00:00:00Z",
-  "tbd": false,
-  "type": "D",
-  "state": "Final",
-  "series": "NL Division Series",
+  "id": 853386,
+  "utc": "2027-04-14T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
   "seriesGame": 2,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Atlanta Braves",
-   "score": 3,
-   "win": true
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 849819,
-  "utc": "2026-10-06T22:00:00Z",
-  "tbd": false,
-  "type": "D",
-  "state": "Final",
-  "series": "NL Division Series",
+  "id": 853385,
+  "utc": "2027-04-15T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
   "seriesGame": 3,
   "ifNec": false,
-  "venue": "Truist Park",
+  "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 3,
-   "win": true
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Atlanta Braves",
-   "score": 1,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 849822,
-  "utc": "2026-10-07T22:00:00Z",
+  "id": 853393,
+  "utc": "2027-04-16T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853392,
+  "utc": "2027-04-17T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853396,
+  "utc": "2027-04-18T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852897,
+  "utc": "2027-04-20T22:40:00Z",
   "tbd": false,
-  "type": "D",
-  "state": "Final",
-  "series": "NL Division Series",
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Citizens Bank Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Philadelphia Phillies",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852899,
+  "utc": "2027-04-21T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Citizens Bank Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Philadelphia Phillies",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852891,
+  "utc": "2027-04-22T23:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Citizens Bank Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Philadelphia Phillies",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852174,
+  "utc": "2027-04-23T22:45:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Nationals Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Washington Nationals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852175,
+  "utc": "2027-04-24T20:05:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Nationals Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Washington Nationals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852173,
+  "utc": "2027-04-25T17:35:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Nationals Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Washington Nationals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853384,
+  "utc": "2027-04-26T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Chicago White Sox",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853383,
+  "utc": "2027-04-27T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Chicago White Sox",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853372,
+  "utc": "2027-04-28T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Chicago White Sox",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853380,
+  "utc": "2027-04-30T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Detroit Tigers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853374,
+  "utc": "2027-05-01T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Detroit Tigers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853377,
+  "utc": "2027-05-02T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Detroit Tigers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852572,
+  "utc": "2027-05-04T01:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "T-Mobile Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Seattle Mariners",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852567,
+  "utc": "2027-05-05T01:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "T-Mobile Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Seattle Mariners",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852568,
+  "utc": "2027-05-06T01:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "T-Mobile Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Seattle Mariners",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853381,
+  "utc": "2027-05-06T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853370,
+  "utc": "2027-05-07T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853371,
+  "utc": "2027-05-08T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853373,
+  "utc": "2027-05-09T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
   "seriesGame": 4,
   "ifNec": false,
-  "venue": "Truist Park",
+  "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": true
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
   },
   "home": {
-   "name": "Atlanta Braves",
-   "score": 1,
-   "win": false
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 849809,
-  "utc": "2026-10-12T00:00:00Z",
+  "id": 853862,
+  "utc": "2027-05-11T07:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Progressive Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Cleveland Guardians",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853864,
+  "utc": "2027-05-12T07:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Progressive Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Cleveland Guardians",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853859,
+  "utc": "2027-05-13T07:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Progressive Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Cleveland Guardians",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854193,
+  "utc": "2027-05-14T07:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Fenway Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Boston Red Sox",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854185,
+  "utc": "2027-05-15T07:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Fenway Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Boston Red Sox",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854187,
+  "utc": "2027-05-16T07:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Fenway Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Boston Red Sox",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853369,
+  "utc": "2027-05-17T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853378,
+  "utc": "2027-05-18T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853379,
+  "utc": "2027-05-19T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853382,
+  "utc": "2027-05-21T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853375,
+  "utc": "2027-05-22T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853376,
+  "utc": "2027-05-23T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853357,
+  "utc": "2027-05-24T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853358,
+  "utc": "2027-05-25T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853365,
+  "utc": "2027-05-26T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853455,
+  "utc": "2027-05-29T01:38:00Z",
   "tbd": false,
-  "type": "L",
-  "state": "Final",
-  "series": "NL Championship Series",
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Angel Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853444,
+  "utc": "2027-05-30T02:07:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Angel Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853448,
+  "utc": "2027-05-30T20:07:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Angel Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853204,
+  "utc": "2027-05-31T19:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
   "seriesGame": 1,
   "ifNec": false,
   "venue": "American Family Field",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 1,
-   "win": false
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Milwaukee Brewers",
-   "score": 2,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 849812,
-  "utc": "2026-10-12T21:00:00Z",
+  "id": 853201,
+  "utc": "2027-06-01T23:40:00Z",
   "tbd": false,
-  "type": "L",
-  "state": "Final",
-  "series": "NL Championship Series",
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
   "seriesGame": 2,
   "ifNec": false,
   "venue": "American Family Field",
   "away": {
    "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Milwaukee Brewers",
-   "score": 7,
-   "win": true
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 849811,
-  "utc": "2026-10-15T00:00:00Z",
+  "id": 853199,
+  "utc": "2027-06-02T17:40:00Z",
   "tbd": false,
-  "type": "L",
-  "state": "Final",
-  "series": "NL Championship Series",
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "American Family Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Milwaukee Brewers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854092,
+  "utc": "2027-06-03T08:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Wrigley Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854101,
+  "utc": "2027-06-04T08:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Wrigley Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854098,
+  "utc": "2027-06-05T08:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Wrigley Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854097,
+  "utc": "2027-06-06T08:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 4,
+  "ifNec": false,
+  "venue": "Wrigley Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Chicago Cubs",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853355,
+  "utc": "2027-06-07T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Milwaukee Brewers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853361,
+  "utc": "2027-06-08T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Milwaukee Brewers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853359,
+  "utc": "2027-06-09T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
   "seriesGame": 3,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
    "name": "Milwaukee Brewers",
-   "score": 6,
-   "win": true
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 2,
-   "win": false
+   "score": null,
+   "win": null
   }
  },
  {
-  "id": 849810,
-  "utc": "2026-10-16T00:00:00Z",
+  "id": 853356,
+  "utc": "2027-06-11T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Pittsburgh Pirates",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853362,
+  "utc": "2027-06-12T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Pittsburgh Pirates",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853366,
+  "utc": "2027-06-13T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Pittsburgh Pirates",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852627,
+  "utc": "2027-06-15T01:45:00Z",
   "tbd": false,
-  "type": "L",
-  "state": "Final",
-  "series": "NL Championship Series",
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Oracle Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852620,
+  "utc": "2027-06-16T01:45:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Oracle Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852623,
+  "utc": "2027-06-17T01:45:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Oracle Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853368,
+  "utc": "2027-06-18T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Miami Marlins",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853363,
+  "utc": "2027-06-19T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Miami Marlins",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853367,
+  "utc": "2027-06-20T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Miami Marlins",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852394,
+  "utc": "2027-06-22T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Tropicana Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Tampa Bay Rays",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852368,
+  "utc": "2027-06-23T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Tropicana Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Tampa Bay Rays",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852372,
+  "utc": "2027-06-24T20:05:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Tropicana Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Tampa Bay Rays",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853283,
+  "utc": "2027-06-25T23:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "loanDepot park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Miami Marlins",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853279,
+  "utc": "2027-06-26T20:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "loanDepot park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Miami Marlins",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853277,
+  "utc": "2027-06-27T17:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "loanDepot park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Miami Marlins",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853364,
+  "utc": "2027-06-28T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Washington Nationals",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853360,
+  "utc": "2027-06-29T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Washington Nationals",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853343,
+  "utc": "2027-06-30T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Washington Nationals",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853342,
+  "utc": "2027-07-01T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "New York Mets",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853344,
+  "utc": "2027-07-02T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "New York Mets",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853345,
+  "utc": "2027-07-03T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "New York Mets",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853353,
+  "utc": "2027-07-04T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
   "seriesGame": 4,
   "ifNec": false,
   "venue": "UNIQLO Field at Dodger Stadium",
   "away": {
-   "name": "Milwaukee Brewers",
-   "score": 6,
-   "win": true
+   "name": "New York Mets",
+   "score": null,
+   "win": null
   },
   "home": {
    "name": "Los Angeles Dodgers",
-   "score": 4,
-   "win": false
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852786,
+  "utc": "2027-07-06T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "PNC Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Pittsburgh Pirates",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852777,
+  "utc": "2027-07-07T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "PNC Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Pittsburgh Pirates",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852780,
+  "utc": "2027-07-08T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "PNC Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Pittsburgh Pirates",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853034,
+  "utc": "2027-07-09T23:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Citi Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "New York Mets",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853028,
+  "utc": "2027-07-10T23:15:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Citi Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "New York Mets",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853016,
+  "utc": "2027-07-11T17:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Citi Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "New York Mets",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853351,
+  "utc": "2027-07-16T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853350,
+  "utc": "2027-07-17T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853348,
+  "utc": "2027-07-18T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Los Angeles Angels",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853349,
+  "utc": "2027-07-19T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Athletics",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853352,
+  "utc": "2027-07-20T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Athletics",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853354,
+  "utc": "2027-07-21T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Athletics",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852459,
+  "utc": "2027-07-24T00:15:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Busch Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "St. Louis Cardinals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852457,
+  "utc": "2027-07-24T23:15:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Busch Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "St. Louis Cardinals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852468,
+  "utc": "2027-07-25T18:15:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Busch Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "St. Louis Cardinals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852699,
+  "utc": "2027-07-27T01:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Petco Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852693,
+  "utc": "2027-07-28T01:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Petco Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852690,
+  "utc": "2027-07-29T01:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Petco Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852689,
+  "utc": "2027-07-29T20:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 4,
+  "ifNec": false,
+  "venue": "Petco Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853346,
+  "utc": "2027-07-30T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853347,
+  "utc": "2027-07-31T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853328,
+  "utc": "2027-08-01T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853331,
+  "utc": "2027-08-03T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Houston Astros",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853329,
+  "utc": "2027-08-04T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Houston Astros",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853330,
+  "utc": "2027-08-05T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Houston Astros",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852613,
+  "utc": "2027-08-07T02:15:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Oracle Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852609,
+  "utc": "2027-08-08T01:05:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Oracle Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852606,
+  "utc": "2027-08-08T20:05:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Oracle Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "San Francisco Giants",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852272,
+  "utc": "2027-08-10T00:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Globe Life Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Texas Rangers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852282,
+  "utc": "2027-08-11T00:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Globe Life Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Texas Rangers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 852285,
+  "utc": "2027-08-12T00:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Globe Life Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Texas Rangers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853333,
+  "utc": "2027-08-13T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Philadelphia Phillies",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853340,
+  "utc": "2027-08-14T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Philadelphia Phillies",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853341,
+  "utc": "2027-08-15T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Philadelphia Phillies",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853337,
+  "utc": "2027-08-16T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853335,
+  "utc": "2027-08-17T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853336,
+  "utc": "2027-08-18T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854223,
+  "utc": "2027-08-20T23:05:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Oriole Park at Camden Yards",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Baltimore Orioles",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854224,
+  "utc": "2027-08-21T22:35:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Oriole Park at Camden Yards",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Baltimore Orioles",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854231,
+  "utc": "2027-08-22T17:35:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Oriole Park at Camden Yards",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Baltimore Orioles",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853898,
+  "utc": "2027-08-23T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Great American Ball Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853894,
+  "utc": "2027-08-24T22:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Great American Ball Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853899,
+  "utc": "2027-08-25T16:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Great American Ball Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Cincinnati Reds",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853338,
+  "utc": "2027-08-27T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "New York Yankees",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853332,
+  "utc": "2027-08-28T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "New York Yankees",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853334,
+  "utc": "2027-08-29T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "New York Yankees",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853339,
+  "utc": "2027-08-30T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "St. Louis Cardinals",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853316,
+  "utc": "2027-08-31T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "St. Louis Cardinals",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853322,
+  "utc": "2027-09-01T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "St. Louis Cardinals",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853479,
+  "utc": "2027-09-03T23:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Kauffman Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Kansas City Royals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853490,
+  "utc": "2027-09-04T23:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Kauffman Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Kansas City Royals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853480,
+  "utc": "2027-09-05T18:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Kauffman Stadium",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Kansas City Royals",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854299,
+  "utc": "2027-09-06T20:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Truist Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Atlanta Braves",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854295,
+  "utc": "2027-09-07T23:15:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Truist Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Atlanta Braves",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854298,
+  "utc": "2027-09-08T16:15:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Truist Park",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Atlanta Braves",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853319,
+  "utc": "2027-09-10T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853321,
+  "utc": "2027-09-11T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853323,
+  "utc": "2027-09-12T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "San Diego Padres",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853324,
+  "utc": "2027-09-13T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Toronto Blue Jays",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853315,
+  "utc": "2027-09-14T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Toronto Blue Jays",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853320,
+  "utc": "2027-09-15T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Toronto Blue Jays",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853327,
+  "utc": "2027-09-16T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853318,
+  "utc": "2027-09-17T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853326,
+  "utc": "2027-09-18T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853325,
+  "utc": "2027-09-19T10:33:00Z",
+  "tbd": true,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 4,
+  "ifNec": false,
+  "venue": "UNIQLO Field at Dodger Stadium",
+  "away": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853725,
+  "utc": "2027-09-22T00:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Coors Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853727,
+  "utc": "2027-09-23T00:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Coors Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 853720,
+  "utc": "2027-09-24T00:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Coors Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Colorado Rockies",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854445,
+  "utc": "2027-09-25T01:40:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 1,
+  "ifNec": false,
+  "venue": "Chase Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854443,
+  "utc": "2027-09-26T00:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 2,
+  "ifNec": false,
+  "venue": "Chase Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
+  }
+ },
+ {
+  "id": 854446,
+  "utc": "2027-09-26T19:10:00Z",
+  "tbd": false,
+  "type": "R",
+  "state": "Scheduled",
+  "series": "Regular Season",
+  "seriesGame": 3,
+  "ifNec": false,
+  "venue": "Chase Field",
+  "away": {
+   "name": "Los Angeles Dodgers",
+   "score": null,
+   "win": null
+  },
+  "home": {
+   "name": "Arizona Diamondbacks",
+   "score": null,
+   "win": null
   }
  }
 ];
