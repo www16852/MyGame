@@ -81,7 +81,7 @@
    ============================================================ */
 
 window.GAMES_DATA = {
-  lastUpdated: "2027-01-01",
+  lastUpdated: "2027-01-02",
 
   games: [
     {
@@ -99,7 +99,7 @@ window.GAMES_DATA = {
         official: ""
       },
       playerCount: "單人 / 線上合作 / PvP / 大型多人線上 (MMO)",
-      price: { current: "", original: "", discount: "", note: "尚未定價（Coming Soon）", asOf: "2027-01-01" },
+      price: { current: "", original: "", discount: "", note: "尚未定價（Coming Soon）", asOf: "2027-01-02" },
       events: [
         { type: "beta", date: "2026年5月30日 ~ 6月2日", sort: "2026-05-30", note: "首次限時限量技術測試（小規模）已結束，開放首個區域「翠影谷地」，含 19 種可收集生物與 4 名頭目，約 3~5 小時內容；本次僅支援單人模式，多人功能仍在開發中" },
         { type: "announcement", date: "2026年7月6日", sort: "2026-07-06", note: "開啟社群「生物命名活動」，邀請玩家為兩種即將亮相的新生物投票命名（徵集期 7/6~7/19，社群投票期 7/23~7/29）；入選玩家名字將永久記錄於遊戲圖鑑" },
@@ -138,7 +138,7 @@ window.GAMES_DATA = {
         official: ""
       },
       playerCount: "單人（含全球排行榜無盡模式）",
-      price: { current: "", original: "", discount: "", note: "尚未定價；試玩版免費開放中（Coming Soon）", asOf: "2027-01-01" },
+      price: { current: "", original: "", discount: "", note: "尚未定價；試玩版免費開放中（Coming Soon）", asOf: "2027-01-02" },
       events: [
         { type: "demo", date: "2026年7月16日起開放", sort: "2026-07-16", note: "Steam 免費試玩版上架；初上架特別好評 92%，截至 9 月 1 日評論數約 1,965 則、好評率 89%（特別好評）；峰值同時上線約 12,000 人，10 天內吸引逾 30 萬試玩玩家（GameDiscover.co 統計），兩週累積逾 20 萬玩家完成約 200 萬次通關；含 8 種難度、每週更新與社群活動；此前經歷 3,000+ 人封閉 Alpha 測試" },
         { type: "announcement", date: "2026年7月23日", sort: "2026-07-23", note: "試玩版首次平衡更新 Patch 0.5.1.718：針對社群回饋大幅擴充可行策略並加入 QoL 優化；截至上線一週試玩人數突破 20 萬；傳奇探索遺物（Legendary Quest Relics）商店費用由 30 降至 25" },
@@ -166,6 +166,12 @@ window.GAMES_DATA = {
   ],
 
   news: [
+    {
+      date: "2027-01-02",
+      gameId: "",
+      title: "新品推薦換入《Rotwood》（多人RogueLike，Klei 90%）與《Romestead》（多人生存 88%），移出《Rogue Blight》《Stormforge》；追蹤遊戲《不朽之樹》《Guildrun》元旦後無新公告；Steam 冬季特賣各折扣持續至 2027/1/4",
+      body: "「新品推薦」雙類型更新：①多人RogueLike 換入《Rotwood》（Klei Entertainment，PC/Switch 2，2026年3月3日1.0正式版，2D格鬥動作 Roguelite，最多4人線上/本地合作，特別好評 90%（2,293 英語則）；Steam 冬季特賣 -34%（NT$ 277，原價 NT$ 421，至 2027/1/4）），移出《Rogue Blight》（讓位給評論數更充足的同類）；②多人生存換入《Romestead》（Romestead Games，PC，2026年5月25日搶先體驗，羅馬末日動作冒險生存，最多8人合作，難度動態調整，特別好評 88%（1,530 英語則）；Steam 冬季特賣 -25%（NT$ 201，原價 NT$ 268，至 2027/1/4）），移出《Stormforge》（318則評論較少，讓位給評論更充足的同類）。追蹤遊戲《不朽之樹》（Never Wither）元旦後無新公告，正式上市日期仍為 TBA；《Guildrun》完整版目標 2027 年上半年，Demo 維持純維護模式，無新公告。Steam 冬季特賣各折扣持續至 2027 年 1 月 4 日：Rotwood -34%（NT$ 277）、Romestead -25%（NT$ 201）、Go Next! -40%（NT$ 166）、Windblown -30%（NT$ 307）、Chained Beasts -35%（NT$ 245）、Sephiria -25%（NT$ 257）、Valheim -20%（NT$ 518）、Enshrouded -20%（NT$ 623）、Windrose -10%（NT$ 439）均持續中；Blood of Rome、TROLLHEIM: GNOMES、Subnautica 2 目前無折扣。"
+    },
     {
       date: "2027-01-01",
       gameId: "",
@@ -1350,21 +1356,21 @@ window.GAMES_DATA = {
   // 新品推薦：關注類型中「已上市／搶先體驗、且評價不錯」的新作（由 AI 依 UPDATE_PROMPT.md 維護）
   discover: [
     {
-      id: "rogueblight",
-      name: "Rogue Blight",
-      nameEn: "Rogue Blight",
+      id: "rotwood",
+      name: "Rotwood",
+      nameEn: "Rotwood",
       interest: "多人RogueLike",
-      genre: "2D 動作 Roguelite / 魂系戰鬥（Souls-like）",
-      developer: "CodeRadGames",
-      platforms: ["PC", "Mac", "Linux"],
-      playerCount: "單人 / 最多 3 人線上合作（含 PvP 模式）",
-      released: "2026年9月3日（正式版）",
-      sort: "2026-09-03",
-      added: "2027-01-01",
-      rating: "特別好評 90%（416 則）",
-      reason: "CodeRadGames 獨立製作的 2D 動作 Roguelite，融合魂系（Souls-like）精準戰鬥與 Roguelite 隨機升級——在黑暗手繪風格的世界中拾取祝福（Blessings）與遺物（Relics）打造多樣 Build，死亡懲罰較重但鼓勵策略應對。支援最多 3 人線上合作（亦提供 PvP 模式），是 2026 年下半年少見兼顧高挑戰性與合作深度的 2D Roguelite 新秀。2026 年 9 月 3 日正式上線，Steam 整體特別好評 90%（416 則）；Steam 冬季特賣 -25%（NT$ 206，原價 NT$ 275，至 2027/1/4）。",
-      price: { current: "NT$ 206", original: "NT$ 275", discount: "-25%", note: "", asOf: "2027-01-01", low: "", lowCut: "", lowDate: "" },
-      links: { steam: "https://store.steampowered.com/app/1890310/Rogue_Blight/", official: "" }
+      genre: "2D 動作 Roguelite / 格鬥（Brawler）",
+      developer: "Klei Entertainment",
+      platforms: ["PC", "Switch 2"],
+      playerCount: "單人 / 1~4 人合作（線上與本地）",
+      released: "2026年3月3日（1.0 正式版；原搶先體驗 2024年4月）",
+      sort: "2026-03-03",
+      added: "2027-01-02",
+      rating: "特別好評 90%（2,293 英語則）",
+      reason: "《Don't Starve》《Oxygen Not Included》開發商 Klei Entertainment 出品的 2D 格鬥動作 Roguelite。玩家在充滿腐化生物的森林中揮劍格鬥，靈活的連段戰鬥系統讓每次打擊都有手感回饋；選擇不同武器類型並透過升級系統打造 Build，在死亡後保留部分進度持續強化角色。支援最多 4 人線上或本地合作，亦支援完整單人。2026 年 3 月 3 日 1.0 正式推出並同步登陸 Nintendo Switch 2（搶先體驗始於 2024 年 4 月），Steam 整體特別好評 90%（2,293 英語則）；Steam 冬季特賣 -34%（NT$ 277，原價 NT$ 421，至 2027/1/4）。",
+      price: { current: "NT$ 277", original: "NT$ 421", discount: "-34%", note: "", asOf: "2027-01-02", low: "", lowCut: "", lowDate: "" },
+      links: { steam: "https://store.steampowered.com/app/2015270/Rotwood/", official: "" }
     },
     {
       id: "gonext",
@@ -1380,7 +1386,7 @@ window.GAMES_DATA = {
       added: "2026-12-27",
       rating: "特別好評 89%（545 則）",
       reason: "Mixidev 出品的第三人稱動作 Roguelite Bullet Heaven——武器全程自動射擊，玩家以跑酷技巧（衝刺、牆跑、連跳）在 11 個世界的怪物浪潮中生存並累積升級 Build；最多 4 人線上合作，節奏快速混亂、相當適合好友同樂。2026 年 11 月 9 日正式上線，Steam 整體特別好評 89%（545 則），Steam 冬季特賣 -40%（NT$ 166，原價 NT$ 278，至 2027 年 1 月 4 日），是 2026 年下半年少見自動射擊 Roguelite 中支援多人合作的新秀。",
-      price: { current: "NT$ 166", original: "NT$ 278", discount: "-40%", note: "", asOf: "2027-01-01", low: "", lowCut: "", lowDate: "" },
+      price: { current: "NT$ 166", original: "NT$ 278", discount: "-40%", note: "", asOf: "2027-01-02", low: "", lowCut: "", lowDate: "" },
       links: { steam: "https://store.steampowered.com/app/5064170/Go_Next/", official: "" }
     },
     {
@@ -1397,7 +1403,7 @@ window.GAMES_DATA = {
       added: "2026-12-20",
       rating: "特別好評 92%（625 則）",
       reason: "Pixelatus 出品的古羅馬生存浪潮（Bullet Heaven）合作 Roguelite——帶領羅馬軍團深入敵陣，每次升級招募新的士兵壯大部隊，以不斷增長的軍勢對抗浩浩蕩蕩的敵人浪潮；支援線上合作，可邀請好友共同征戰。自 2026 年 12 月 8 日正式上線以來，Steam 整體特別好評 92%（625 則），是 2026 年 12 月最新上線的合作 Roguelite 新秀。",
-      price: { current: "NT$ 198", original: "", discount: "", note: "", asOf: "2027-01-01", low: "NT$ 178", lowCut: "-10%", lowDate: "2026-12-08" },
+      price: { current: "NT$ 198", original: "", discount: "", note: "", asOf: "2027-01-02", low: "NT$ 178", lowCut: "-10%", lowDate: "2026-12-08" },
       links: { steam: "https://store.steampowered.com/app/2659460/Blood_of_Rome/", official: "" }
     },
     {
@@ -1409,7 +1415,7 @@ window.GAMES_DATA = {
       developer: "Featherweight Games",
       platforms: ["PC", "PS5", "Xbox Series", "Switch"],
       playerCount: "1~4 人線上合作（支援跨平台、分割螢幕與遠端遊玩）",
-      price: { current: "NT$ 245", original: "NT$ 377", discount: "-35%", note: "", asOf: "2027-01-01", low: "NT$ 245", lowCut: "-35%", lowDate: "2026-10-15" },
+      price: { current: "NT$ 245", original: "NT$ 377", discount: "-35%", note: "", asOf: "2027-01-02", low: "NT$ 245", lowCut: "-35%", lowDate: "2026-10-15" },
       released: "2026年10月15日（1.0 正式版）",
       sort: "2026-10-15",
       added: "2026-10-16",
@@ -1426,7 +1432,7 @@ window.GAMES_DATA = {
       developer: "TEAM HORAY",
       platforms: ["PC", "Mac"],
       playerCount: "單人 / 1~4 人線上合作",
-      price: { current: "NT$ 257", original: "NT$ 343", discount: "-25%", note: "", asOf: "2027-01-01", low: "NT$ 160", lowCut: "-40%", lowDate: "2026-07-31" },
+      price: { current: "NT$ 257", original: "NT$ 343", discount: "-25%", note: "", asOf: "2027-01-02", low: "NT$ 160", lowCut: "-40%", lowDate: "2026-07-31" },
       released: "2026年7月31日（1.0 正式版）",
       sort: "2026-07-31",
       added: "2026-08-21",
@@ -1443,7 +1449,7 @@ window.GAMES_DATA = {
       developer: "Unknown Worlds",
       platforms: ["PC", "Xbox Series"],
       playerCount: "單人 / 最多 4 人合作",
-      price: { current: "NT$ 699", original: "", discount: "", note: "", asOf: "2027-01-01", low: "NT$ 699", lowCut: "", lowDate: "2026-05-11" },
+      price: { current: "NT$ 699", original: "", discount: "", note: "", asOf: "2027-01-02", low: "NT$ 699", lowCut: "", lowDate: "2026-05-11" },
       released: "2026年5月14日 搶先體驗",
       sort: "2026-05-14",
       added: "2026-07-15",
@@ -1460,7 +1466,7 @@ window.GAMES_DATA = {
       developer: "Iron Gate（發行：Coffee Stain Publishing）",
       platforms: ["PC", "Xbox Series", "Xbox One", "PS5", "Switch 2"],
       playerCount: "單人 / 最多 10 人合作",
-      price: { current: "NT$ 518", original: "NT$ 648", discount: "-20%", note: "", asOf: "2027-01-01", low: "NT$ 159", lowCut: "-50%", lowDate: "2024-12-13" },
+      price: { current: "NT$ 518", original: "NT$ 648", discount: "-20%", note: "", asOf: "2027-01-02", low: "NT$ 159", lowCut: "-50%", lowDate: "2024-12-13" },
       released: "2026年9月9日（1.0 正式版）",
       sort: "2026-09-09",
       added: "2026-09-14",
@@ -1477,30 +1483,13 @@ window.GAMES_DATA = {
       developer: "Keen Games",
       platforms: ["PC", "PS5"],
       playerCount: "單人 / 最多 16 人合作",
-      price: { current: "NT$ 623", original: "NT$ 779", discount: "-20%", note: "", asOf: "2027-01-01", low: "NT$ 374", lowCut: "-25%", lowDate: "2026-08-31" },
+      price: { current: "NT$ 623", original: "NT$ 779", discount: "-20%", note: "", asOf: "2027-01-02", low: "NT$ 374", lowCut: "-25%", lowDate: "2026-08-31" },
       released: "2024年1月24日 搶先體驗；2026年10月15日 1.0 正式版",
       sort: "2026-10-15",
       added: "2026-09-28",
       rating: "特別好評 87%（49,891 英語則）；近 30 天 85%（1,580 則）",
       reason: "廣受好評的合作生存動作 RPG：玩家在被迷霧侵蝕的奇幻世界中採集資源、建造要塞、深入地牢並挑戰強大 Boss，技能樹提供豐富的職業與 Build 彈性。最多 16 人合作共建一個世界，無 PvP；自 2024 年 1 月搶先體驗以來 EA 期間超過 500 萬玩家遊玩。**1.0 正式版已於 2026 年 10 月 15 日正式上線（PC + PS5/PS5 Pro 同步登陸）**：新增 9 款全新咒術（暴風雪、球狀閃電、三屬性圖騰＋虛空骷髏召喚型）、Fell Dragon Youngling 降至地面（近戰不需震暈即可攻擊）、釣魚系統全面重做（魚餌以生態區為主要來源）、新生態區與敵人種類、新裝甲套裝，及中低階電腦效能優化；Xbox Series X|S 版目標 2027 年春季推出。Steam 整體好評率 87%（49,891 英語則），近 30 天 85%（特別好評）；首發 -10% 折扣已於 10/29 截止，現售原價 NT$ 779，是 2026 年秋季多人生存類最受矚目的里程碑。",
       links: { steam: "https://store.steampowered.com/app/1203620/Enshrouded/", official: "" }
-    },
-    {
-      id: "stormforge",
-      name: "Stormforge",
-      nameEn: "Stormforge",
-      interest: "多人生存",
-      genre: "開放世界合作生存建造",
-      developer: "Roboto Games",
-      platforms: ["PC"],
-      playerCount: "單人 / 最多 8 人合作",
-      released: "2026年11月10日 搶先體驗",
-      sort: "2026-11-10",
-      added: "2026-11-24",
-      rating: "特別好評 87%（318+ 則）",
-      reason: "D&D 與布蘭登．山德森《風暴光》宇宙世界觀啟發的開放世界合作生存建造遊戲。最多 8 人組隊在程序生成的魔法大陸上採集資源、建造要塞，並在週期性爆發的「魔法風暴（Stormwave）」中抵禦怪物浪潮、探索廢墟與 Boss 地城；遊戲內建 Modding 工具，玩家可自製地圖、任務與模組，EA 存檔保證可移轉至 1.0。2026 年 11 月 10 日搶先體驗上線，Launch 包含三個生態區、三名 Boss，以及多人合作語音支援；上線一個月已累積 318 則 Steam 評論、特別好評 87%，Steam 台灣區現售 NT$ 348；**2026/11/20 DLSS 修復更新**：修復 DLSS/DLAA 相關問題，並新增可關閉「建造穩定性（Build Stability）」限制的選項；含 33 項改善與 Bug 修復。**2026/11/5 官方路線圖**：2026 年 12 月推出修復補丁；2027 年春季新增「冰原峰脈（Ice Breaker Peaks）」生態區與德魯伊（Druid）職業（含寵物與農業系統）；2027 年夏季新增 NPC 任務系統、更深技能樹等；2027 年秋季目標推出 1.0 正式版（EA 預計約一年）。",
-      price: { current: "NT$ 278", original: "NT$ 348", discount: "-20%", note: "", asOf: "2027-01-01", low: "NT$ 278", lowCut: "-20%", lowDate: "2026-12-18" },
-      links: { steam: "https://store.steampowered.com/app/2826790/Stormforge/", official: "" }
     },
     {
       id: "trollheimgnomes",
@@ -1516,7 +1505,7 @@ window.GAMES_DATA = {
       added: "2026-12-10",
       rating: "特別好評 87%（684 則）",
       reason: "Nordic 民俗風格的 PvE 合作生存製作：玩家扮演在黑暗森林中尋找失蹤親族的矮人地精（Gnomes），採集資源、在樹梢建造家園，並與北歐神話中的 Väsen 生物互動（部分友善、部分危險）。最多 8 人線上合作，亦支援單人；由 Fireshine Games 發行（同為《Chained Beasts》發行商之一）。2026 年 12 月 7 日搶先體驗上線後累積至 684+ 則評論（特別好評 87%）；首發 -20% 折扣（NT$ 350）已於 12 月 22 日截止，現回復原價 NT$ 438；整體定位與《Valheim》《Stormforge》互補，以輕柔 Nordic 氛圍取勝，EA 期間持續更新。",
-      price: { current: "NT$ 438", original: "", discount: "", note: "", asOf: "2027-01-01", low: "NT$ 350", lowCut: "-20%", lowDate: "2026-12-07" },
+      price: { current: "NT$ 438", original: "", discount: "", note: "", asOf: "2027-01-02", low: "NT$ 350", lowCut: "-20%", lowDate: "2026-12-07" },
       links: { steam: "https://store.steampowered.com/app/4139890/TROLLHEIM_GNOMES/", official: "" }
     },
     {
@@ -1533,7 +1522,7 @@ window.GAMES_DATA = {
       added: "2026-12-14",
       rating: "特別好評 92%（5,000+ 則）",
       reason: "《Dead Cells》原班人馬 Motion Twin 的合作 Roguelite 新作。最多 3 人線上合作，在急速變化的 Vortex 中拚搏，以高速近戰格鬥、武器切換和多角色協同升級 Build。搶先體驗期間持續 10 次大型更新，整體好評率穩定在特別好評 92%（5,000+ 則）。**2026 年 12 月 11 日 The Game Awards 正式公布 1.0 上市日期：2027 年 3 月 4 日**，同步揭露最終 Boss 與最終生態區預告影片；EA 存檔將完整沿用至 1.0；Steam 台灣區 -30% 特賣（NT$ 307，原價 NT$ 439）已納入 Steam 冬季特賣延續至 2027 年 1 月 4 日，欲購入的玩家請把握機會。",
-      price: { current: "NT$ 307", original: "NT$ 439", discount: "-30%", note: "", asOf: "2027-01-01", low: "NT$ 307", lowCut: "-30%", lowDate: "2026-12-14" },
+      price: { current: "NT$ 307", original: "NT$ 439", discount: "-30%", note: "", asOf: "2027-01-02", low: "NT$ 307", lowCut: "-30%", lowDate: "2026-12-14" },
       links: { steam: "https://store.steampowered.com/app/1911610/Windblown/", official: "https://windblown.game/" }
     },
     {
@@ -1550,8 +1539,25 @@ window.GAMES_DATA = {
       added: "2026-12-30",
       rating: "特別好評 87%（50,000+ 則）",
       reason: "《風啟之旅》由 Windrose Crew 開發、Pocketpair（《幻獸帕魯》發行商）發行，是一款以架空海盜時代為背景的 PvE 開放世界生存冒險——「建造、製作、生存」三位一體，兼具酣暢的海戰登艦戰鬥與海陸雙線探索；程序生成世界確保每次旅程獨一無二。最多 8 人線上合作，亦支援完整單人模式與自架伺服器；開放世界中有逾 100 個地下城與特殊地點暗藏寶藏，並以真實歷史海盜人物為原型打造超自然 Boss。2026 年 4 月 14 日搶先體驗上線，首月峰值 69,000 人同時在線並迅速突破 150 萬份銷量；Steam 整體特別好評 87%（50,000+ 則），Kotaku 稱「是我近期在線上遊戲中玩得最開心的一次」；Steam 冬季特賣 -10%（NT$ 439，原價 NT$ 488，至 2027/1/4）；EA 開發持續推進中。",
-      price: { current: "NT$ 439", original: "NT$ 488", discount: "-10%", note: "", asOf: "2027-01-01", low: "NT$ 439", lowCut: "-10%", lowDate: "2026-04-14" },
+      price: { current: "NT$ 439", original: "NT$ 488", discount: "-10%", note: "", asOf: "2027-01-02", low: "NT$ 439", lowCut: "-10%", lowDate: "2026-04-14" },
       links: { steam: "https://store.steampowered.com/app/3041230/Windrose/", official: "https://playwindrose.com/" }
+    },
+    {
+      id: "romestead",
+      name: "Romestead",
+      nameEn: "Romestead",
+      interest: "多人生存",
+      genre: "動作冒險生存建造 / 開放世界",
+      developer: "Romestead Games",
+      platforms: ["PC"],
+      playerCount: "單人 / 最多 8 人合作（含 LAN，難度動態調整）",
+      released: "2026年5月25日 搶先體驗",
+      sort: "2026-05-25",
+      added: "2027-01-02",
+      rating: "特別好評 88%（1,530 英語則）",
+      reason: "以羅馬世界末日為背景的動作冒險生存遊戲：玩家在神靈凋零的世界中對抗不死亡靈、採集資源，在程序生成的大地上建立並壯大聚落，故事主軸是恢復羅馬眾神的榮耀。含手工打造的地下城與 Boss；最多 8 人線上或 LAN 合作，難度隨玩家人數動態調整，亦支援完整單人。2026 年 5 月 25 日搶先體驗上線，Steam 特別好評 88%（1,530 英語則）；Steam 冬季特賣 -25%（NT$ 201，原價 NT$ 268，至 2027/1/4）。",
+      price: { current: "NT$ 201", original: "NT$ 268", discount: "-25%", note: "", asOf: "2027-01-02", low: "", lowCut: "", lowDate: "" },
+      links: { steam: "https://store.steampowered.com/app/1805320/Romestead/", official: "" }
     }
   ]
 };
